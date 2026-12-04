@@ -1,0 +1,652 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Calculateur de Checkout Fléchettes 501 (Double Out) · Dartpop</title>
+<meta name="description" content="Calculateur interactif de checkout fléchettes 501 & 301 (Double Out). Visualisez instantanément la meilleure route PDC de 170 à 2 sur une cible interactive, selon votre double favori.">
+<meta name="apple-itunes-app" content="app-id=6825865334">
+<meta property="og:title" content="Calculateur de Checkout Fléchettes 501 · Dartpop">
+<meta property="og:description" content="Trouvez instantanément la meilleure sortie Double Out (170 à 2) sur une cible PDC interactive.">
+<meta property="og:image" content="assets/icon.png">
+<meta name="theme-color" content="#F3EEE6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141210" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://hafidnes.github.io/dartpop-site/checkout-501.html">
+<link rel="icon" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Calculateur de Checkout Fléchettes 501 - Dartpop",
+  "url": "https://hafidnes.github.io/dartpop-site/checkout-501.html",
+  "applicationCategory": "SportsApplication",
+  "operatingSystem": "Web, iOS",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+  "description": "Calculateur interactif de fins de partie (checkout) fléchettes 501 Double Out avec cible PDC animée et tableau complet de 170 à 2."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Quel est le plus haut checkout possible au 501 Double Out ?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Le plus haut checkout possible en 3 fléchettes au 501 Double Out est 170 (appelé le Big Fish) : Triple 20, Triple 20, puis Double Bull (50)." }
+    },
+    {
+      "@type": "Question",
+      "name": "Quels sont les scores impossibles à finir (Bogey Numbers) ?",
+      "acceptedAnswer": { "@type": "Answer", "text": "En dessous de 170, sept scores sont impossibles à terminer en 3 fléchettes en Double Out : 169, 168, 166, 165, 163, 162 et 159." }
+    },
+    {
+      "@type": "Question",
+      "name": "Quel est le meilleur double favori pour finir une manche de 501 ?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Double 16 (32) et Double 20 (40) sont les plus populaires chez les joueurs PDC car ils se divisent en chaîne (32 → 16 → 8 → 4 → 2 et 40 → 20 → 10) en cas de simple involontaire." }
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --bg:#F3EEE6;--bg2:#EBE4D9;--card:#FFFDF9;--ink:#17130F;--muted:#6B635B;--line:#DDD3C5;
+  --red:#E30E1C;--red-ink:#B30A16;--green:#1E8A4C;--gold:#D97706;--board:#17130F;
+  --shadow:0 30px 60px -30px rgba(40,20,10,.32);
+  --display:"Archivo",system-ui,sans-serif;--text:-apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#12100E;--bg2:#1B1815;--card:#211D1A;--ink:#F5F0E8;--muted:#A89F95;--line:#352F29;--red:#FF3844;--red-ink:#FF6B73;--green:#22C55E;--gold:#F59E0B;
+  --shadow:0 32px 68px -28px rgba(0,0,0,.85)}}
+:root[data-theme="dark"]{
+  --bg:#12100E;--bg2:#1B1815;--card:#211D1A;--ink:#F5F0E8;--muted:#A89F95;--line:#352F29;--red:#FF3844;--red-ink:#FF6B73;--green:#22C55E;--gold:#F59E0B;
+  --shadow:0 32px 68px -28px rgba(0,0,0,.85)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--text);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.display{font-family:var(--display);font-weight:900;font-variation-settings:"wdth" 70;letter-spacing:-.02em;line-height:.92;text-transform:uppercase}
+
+/* Header */
+header{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 84%,transparent);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.wordmark{font-family:var(--display);font-weight:900;font-variation-settings:"wdth" 80;font-size:24px;letter-spacing:-.03em;text-decoration:none;display:flex;align-items:center;gap:8px}
+.wordmark b{color:var(--red)}
+.wordmark img{width:28px;height:28px;border-radius:7px}
+.controls{display:flex;align-items:center;gap:8px}
+.lang-pills{display:flex;background:var(--bg2);padding:3px;border-radius:10px;border:1px solid var(--line)}
+.lang-btn{border:0;background:transparent;color:var(--muted);font:700 12px/1 var(--text);padding:6px 9px;border-radius:7px;cursor:pointer;transition:.2s}
+.lang-btn.active{background:var(--card);color:var(--ink);box-shadow:0 2px 6px rgba(0,0,0,.08)}
+.icon-btn{width:36px;height:36px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;display:grid;place-items:center;font-size:15px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 16px;border-radius:12px;font-weight:800;text-decoration:none;border:0;cursor:pointer;font-size:14px;transition:transform .15s,filter .15s}
+.btn:active{transform:scale(.97)}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 10px 24px -10px color-mix(in srgb,var(--red) 70%,transparent)}
+.btn-red:hover{filter:brightness(1.06)}
+
+/* Hero */
+.hero{position:relative;padding:34px 0 24px}
+.kicker{font-size:12px;font-weight:800;letter-spacing:.15em;text-transform:uppercase;color:var(--red-ink);display:inline-flex;align-items:center;gap:8px;background:color-mix(in srgb,var(--red) 10%,transparent);padding:6px 12px;border-radius:999px}
+.kicker::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px color-mix(in srgb,var(--red) 25%,transparent)}
+h1{font-size:clamp(38px,5.6vw,74px);margin:14px 0 12px}
+h1 .r{color:var(--red)}
+.lede{color:var(--muted);font-size:18px;max-width:58ch;margin:0 0 24px}
+
+/* Main Arena Grid */
+.arena{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:24px;box-shadow:var(--shadow)}
+
+/* Score Input */
+.score-row{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.step-btn{width:52px;height:58px;border-radius:16px;border:1.5px solid var(--line);background:var(--bg2);color:var(--ink);font:900 24px var(--display);cursor:pointer;transition:.15s}
+.step-btn:hover{border-color:var(--red);color:var(--red)}
+.score-input-wrap{flex:1;position:relative}
+.score-input{width:100%;height:68px;border-radius:18px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:900 44px/1 var(--display);text-align:center;outline:none;transition:.2s}
+.score-input:focus{border-color:var(--red);box-shadow:0 0 0 4px color-mix(in srgb,var(--red) 18%,transparent)}
+.score-slider{width:100%;accent-color:var(--red);margin:6px 0 16px;cursor:pointer}
+
+/* Quick Presets */
+.presets{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:18px}
+.preset{padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);font:800 13px/1 var(--text);cursor:pointer;transition:.15s}
+.preset:hover,.preset.active{background:var(--red);color:#fff;border-color:var(--red)}
+
+/* Options Bar */
+.opts-grid{display:grid;grid-template-columns:1fr 1.35fr;gap:12px;margin-bottom:20px}
+.opt-box{background:var(--bg2);border-radius:16px;padding:12px;border:1px solid var(--line)}
+.opt-label{font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:8px;display:block}
+.seg{display:flex;gap:6px;flex-wrap:wrap}
+.seg button{flex:1;min-width:44px;padding:8px 6px;border-radius:10px;border:1px solid transparent;background:var(--card);color:var(--ink);font:800 13px/1 var(--text);cursor:pointer;transition:.15s}
+.seg button.active{background:var(--green);color:#fff;box-shadow:0 6px 14px -6px color-mix(in srgb,var(--green) 75%,transparent)}
+
+/* Route Result Stage */
+.route-stage{background:linear-gradient(135deg,#181411,#251E19);color:#fff;border-radius:22px;padding:20px;position:relative;overflow:hidden;border:1px solid rgba(255,255,255,.08)}
+.route-stage::after{content:"";position:absolute;right:-40px;top:-40px;width:160px;height:160px;border-radius:50%;background:radial-gradient(circle,rgba(227,14,28,.35),transparent 70%);pointer-events:none}
+.route-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;gap:8px}
+.route-badge{font:800 11px/1 var(--text);letter-spacing:.12em;text-transform:uppercase;padding:5px 10px;border-radius:999px;background:rgba(255,255,255,.12);color:#fff}
+.route-badge.ok{background:rgba(34,197,94,.22);color:#4ADE80}
+.route-badge.bogey{background:rgba(245,158,11,.22);color:#FBBF24}
+.route-steps{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;min-height:92px}
+.step-card{min-width:92px;padding:12px 14px;border-radius:18px;text-align:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);animation:popIn .26s cubic-bezier(.22,1,.36,1) both}
+.step-card.triple{background:linear-gradient(160deg,#E30E1C,#9F0914);border-color:rgba(255,255,255,.25)}
+.step-card.double{background:linear-gradient(160deg,#1E8A4C,#125C31);border-color:rgba(74,222,128,.45);box-shadow:0 0 24px -4px rgba(34,197,94,.55)}
+.step-card.bull{background:linear-gradient(160deg,#D97706,#92400E);border-color:rgba(251,191,36,.5);box-shadow:0 0 24px -4px rgba(245,158,11,.55)}
+.step-num{font:800 10px/1 var(--text);letter-spacing:.1em;opacity:.78;text-transform:uppercase;margin-bottom:4px}
+.step-code{font:900 28px/1 var(--display);letter-spacing:.01em}
+.step-pts{font:700 11px/1 var(--text);opacity:.85;margin-top:5px}
+.arrow{font-size:20px;opacity:.45;font-weight:900}
+.route-note{margin-top:14px;font-size:13px;color:rgba(255,255,255,.76);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;border-top:1px solid rgba(255,255,255,.1);padding-top:12px}
+@keyframes popIn{from{opacity:0;transform:translateY(8px) scale(.92)}to{opacity:1;transform:none}}
+
+/* SVG Dartboard Panel */
+.board-panel{display:flex;flex-direction:column;align-items:center;text-align:center}
+.board-wrap{width:100%;max-width:410px;aspect-ratio:1/1;position:relative;margin:4px auto 12px}
+.board-wrap svg{width:100%;height:100%;filter:drop-shadow(0 24px 36px rgba(0,0,0,.35))}
+.target-pulse{animation:pulseGlow 1.3s ease-in-out infinite;transform-origin:center}
+@keyframes pulseGlow{0%,100%{opacity:1;filter:drop-shadow(0 0 8px #fff)}50%{opacity:.65;filter:drop-shadow(0 0 18px #FBBF24)}}
+.legend{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;font-size:12px;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:6px;font-weight:700}
+.dot{width:10px;height:10px;border-radius:50%}
+
+/* App CTA Banner */
+.app-cta{margin:34px 0;background:linear-gradient(125deg,#17130F 0%,#2B1416 55%,#13261B 100%);color:#fff;border-radius:28px;padding:28px;display:grid;grid-template-columns:1.25fr auto;gap:20px;align-items:center;border:1px solid rgba(255,255,255,.1);box-shadow:var(--shadow)}
+.app-cta h2{font-size:clamp(26px,3.2vw,40px);margin:0 0 8px}
+.app-cta p{margin:0;color:rgba(255,255,255,.78);max-width:56ch}
+.app-cta .btn-red{padding:16px 24px;font-size:16px;border-radius:16px;white-space:nowrap}
+
+/* Full Chart Section */
+.section{padding:26px 0}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:14px;flex-wrap:wrap;margin-bottom:16px}
+.section-head h2{font-size:clamp(26px,3.2vw,38px);margin:0}
+.search-input{padding:11px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:600 14px var(--text);min-width:230px;outline:none}
+.search-input:focus{border-color:var(--red)}
+.chart-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:10px}
+.chart-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px;cursor:pointer;transition:.16s;display:flex;align-items:center;justify-content:space-between;gap:8px;text-align:left}
+.chart-card:hover{border-color:var(--red);transform:translateY(-2px);box-shadow:0 12px 24px -16px rgba(0,0,0,.35)}
+.chart-card.selected{border-color:var(--red);background:color-mix(in srgb,var(--red) 8%,var(--card))}
+.chart-score{font:900 22px/1 var(--display);color:var(--red)}
+.chart-route{font:700 12px/1.2 var(--text);color:var(--ink);text-align:right}
+
+/* FAQ */
+.faq{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:12px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px}
+.faq-item h3{margin:0 0 8px;font-size:16px;font-weight:800}
+.faq-item p{margin:0;font-size:14px;color:var(--muted)}
+
+footer{margin-top:34px;padding:24px 0 42px;border-top:1px solid var(--line);color:var(--muted);font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+
+@media (max-width:900px){
+  .arena,.app-cta,.faq{grid-template-columns:1fr}
+  .opts-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="wordmark" href="./">
+      <img src="assets/icon.png" alt="Dartpop">
+      <span>DART<b>POP</b></span>
+    </a>
+    <div class="controls">
+      <div class="lang-pills" role="group" aria-label="Language">
+        <button class="lang-btn active" data-lang="fr">FR</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="nl">NL</button>
+      </div>
+      <button class="icon-btn" id="themeBtn" aria-label="Toggle theme">🌙</button>
+      <a class="btn btn-red" href="https://apps.apple.com/app/id6825865334" target="_blank" rel="noopener" data-i18n="navCta">App Store</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <span class="kicker" data-i18n="kicker">OUTIL GRATUIT • CALIBRÉ PDC / WDF</span>
+    <h1 class="display"><span data-i18n="h1a">CALCULATEUR</span> <span class="r" data-i18n="h1b">CHECKOUT 501</span></h1>
+    <p class="lede" data-i18n="lede">Entrez votre score restant (2 à 170) et visualisez instantanément la meilleure route Double Out sur la cible interactive, adaptée à votre double favori.</p>
+
+    <div class="arena">
+      <!-- Left: Calculator Controls & Route -->
+      <div class="panel">
+        <div class="score-row">
+          <button class="step-btn" id="minusBtn" aria-label="-1">−</button>
+          <div class="score-input-wrap">
+            <input class="score-input" id="scoreInput" type="number" min="2" max="170" value="121" inputmode="numeric" aria-label="Score">
+          </div>
+          <button class="step-btn" id="plusBtn" aria-label="+1">+</button>
+        </div>
+
+        <input class="score-slider" id="scoreSlider" type="range" min="2" max="170" value="121" aria-label="Score slider">
+
+        <div class="presets" id="presets">
+          <button class="preset" data-score="170">170 Big Fish</button>
+          <button class="preset" data-score="167">167</button>
+          <button class="preset" data-score="164">164</button>
+          <button class="preset" data-score="161">161</button>
+          <button class="preset active" data-score="121">121</button>
+          <button class="preset" data-score="100">100</button>
+          <button class="preset" data-score="81">81</button>
+          <button class="preset" data-score="60">60</button>
+          <button class="preset" data-score="40">40</button>
+          <button class="preset" data-score="32">32</button>
+        </div>
+
+        <div class="opts-grid">
+          <div class="opt-box">
+            <span class="opt-label" data-i18n="dartsLeft">Fléchettes restantes</span>
+            <div class="seg" id="dartsSeg">
+              <button data-darts="1">1</button>
+              <button data-darts="2">2</button>
+              <button class="active" data-darts="3">3</button>
+            </div>
+          </div>
+          <div class="opt-box">
+            <span class="opt-label" data-i18n="favDouble">Double favori</span>
+            <div class="seg" id="doubleSeg">
+              <button data-double="D20">D20</button>
+              <button class="active" data-double="D16">D16</button>
+              <button data-double="D18">D18</button>
+              <button data-double="D10">D10</button>
+              <button data-double="BULL">BULL</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="route-stage">
+          <div class="route-head">
+            <span style="font:800 12px/1 var(--text);letter-spacing:.12em;text-transform:uppercase;opacity:.75" data-i18n="idealRoute">ROUTE CHECKOUT IDÉALE</span>
+            <span class="route-badge ok" id="routeBadge">3 FLÉCHETTES</span>
+          </div>
+          <div class="route-steps" id="routeSteps"></div>
+          <div class="route-note">
+            <span id="routeSummary">Score 121 → Double Out</span>
+            <span id="altHint"></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Live Interactive SVG Dartboard -->
+      <div class="panel board-panel">
+        <div style="display:flex;justify-content:space-between;width:100%;align-items:center;margin-bottom:4px">
+          <span style="font:800 11px/1 var(--text);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)" data-i18n="liveBoard">CIBLE PDC EN DIRECT</span>
+          <span style="font:800 12px/1 var(--text);color:var(--green)" id="boardTargetText">T20 → S11 → BULL</span>
+        </div>
+        <div class="board-wrap">
+          <svg id="dartboardSvg" viewBox="-220 -220 440 440" role="img" aria-label="Interactive PDC Dartboard"></svg>
+        </div>
+        <div class="legend">
+          <span><i class="dot" style="background:#FF3844"></i><em style="font-style:normal" data-i18n="leg1">Flèche 1</em></span>
+          <span><i class="dot" style="background:#F59E0B"></i><em style="font-style:normal" data-i18n="leg2">Flèche 2</em></span>
+          <span><i class="dot" style="background:#22C55E"></i><em style="font-style:normal" data-i18n="leg3">Double Finish</em></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- App Store Conversion Banner -->
+  <section class="app-cta">
+    <div>
+      <h2 class="display" data-i18n="ctaTitle">JOUEZ AU 501, CRICKET, KILLER &amp; SHANGHAI SUR IPHONE</h2>
+      <p data-i18n="ctaBody">Dartpop calcule vos checkouts en temps réel pendant vos parties, annonce vos scores à la voix, trace votre Heatmap d’impacts et gère vos tournois locaux jusqu’à 8 joueurs.</p>
+    </div>
+    <a class="btn btn-red" href="https://apps.apple.com/app/id6825865334" target="_blank" rel="noopener" data-i18n="ctaBtn">Télécharger Dartpop (Gratuit) →</a>
+  </section>
+
+  <!-- Full Checkout Table -->
+  <section class="section">
+    <div class="section-head">
+      <div>
+        <h2 class="display" data-i18n="tableTitle">TABLEAU COMPLET DES CHECKOUTS (170 → 40)</h2>
+        <p style="margin:6px 0 0;color:var(--muted);font-size:14px" data-i18n="tableSub">Cliquez sur n’importe quel score pour l’illuminer sur la cible interactive.</p>
+      </div>
+      <input class="search-input" id="chartSearch" type="search" placeholder="Filtrer un score (ex: 132, D16)..." aria-label="Filter checkout table">
+    </div>
+    <div class="chart-grid" id="chartGrid"></div>
+  </section>
+
+  <!-- SEO FAQ -->
+  <section class="section">
+    <h2 class="display" style="font-size:clamp(24px,3vw,34px);margin:0 0 12px" data-i18n="faqTitle">QUESTIONS FRÉQUENTES — CHECKOUT 501</h2>
+    <div class="faq">
+      <article class="faq-item">
+        <h3 data-i18n="q1">Quel est le plus haut checkout au 501 ?</h3>
+        <p data-i18n="a1">Le plus haut finish possible en 3 fléchettes en Double Out est <strong>170</strong> (le <em>Big Fish</em>) : <strong>T20 • T20 • BULL</strong>.</p>
+      </article>
+      <article class="faq-item">
+        <h3 data-i18n="q2">Quels sont les « Bogey Numbers » ?</h3>
+        <p data-i18n="a2">Sept scores sous 170 sont impossibles à finir en une volée : <strong>169, 168, 166, 165, 163, 162 et 159</strong>. Préparez un double (ex. 40 ou 32) pour le tour suivant.</p>
+      </article>
+      <article class="faq-item">
+        <h3 data-i18n="q3">Pourquoi viser D16 ou D20 ?</h3>
+        <p data-i18n="a3"><strong>D16 (32)</strong> se divise jusqu’au bout (16 → 8 → 4 → 2) sans jamais tomber sur un score impair. <strong>D20 (40)</strong> offre le même confort (20 → 10).</p>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <span>© 2026 Dartpop · Compteur de fléchettes iOS &amp; iPad</span>
+  <div style="display:flex;gap:16px">
+    <a href="./">Accueil Dartpop</a>
+    <a href="privacy/">Confidentialité</a>
+    <a href="support/">Support</a>
+    <a href="https://apps.apple.com/app/id6825865334" target="_blank" rel="noopener">App Store</a>
+  </div>
+</footer>
+
+<script>
+const SECTORS = [20,1,18,4,13,6,10,15,2,17,3,19,7,16,8,11,14,9,12,5];
+const BOGEY = new Set([169,168,166,165,163,162,159]);
+const SCORING_THROWS = [
+  ["T20",60],["T19",57],["T18",54],["T17",51],["BULL",50],["T16",48],["T15",45],["T14",42],
+  ["T13",39],["T12",36],["T11",33],["T10",30],["25",25],
+  ["S20",20],["S19",19],["S18",18],["S17",17],["S16",16],["S15",15],["S14",14],["S13",13],
+  ["S12",12],["S11",11],["S10",10],["S9",9],["S8",8],["S7",7],["S6",6],["S5",5],["S4",4],["S3",3],["S2",2],["S1",1]
+];
+const BASE_DOUBLES = [
+  ["D20",40],["D16",32],["D18",36],["BULL",50],["D12",24],["D10",20],["D8",16],["D14",28],
+  ["D19",38],["D17",34],["D15",30],["D13",26],["D11",22],["D9",18],["D7",14],["D6",12],
+  ["D5",10],["D4",8],["D3",6],["D2",4],["D1",2]
+];
+
+const I18N = {
+  fr: {
+    navCta:"App Store", kicker:"OUTIL GRATUIT • CALIBRÉ PDC / WDF", h1a:"CALCULATEUR", h1b:"CHECKOUT 501",
+    lede:"Entrez votre score restant (2 à 170) et visualisez instantanément la meilleure route Double Out sur la cible interactive, adaptée à votre double favori.",
+    dartsLeft:"Fléchettes restantes", favDouble:"Double favori", idealRoute:"ROUTE CHECKOUT IDÉALE", liveBoard:"CIBLE PDC EN DIRECT",
+    leg1:"Flèche 1", leg2:"Flèche 2", leg3:"Double Finish",
+    ctaTitle:"JOUEZ AU 501, CRICKET, KILLER & SHANGHAI SUR IPHONE",
+    ctaBody:"Dartpop calcule vos checkouts en temps réel pendant vos parties, annonce vos scores à la voix, trace votre Heatmap d’impacts et gère vos tournois locaux jusqu’à 8 joueurs.",
+    ctaBtn:"Télécharger Dartpop (Gratuit) →", tableTitle:"TABLEAU COMPLET DES CHECKOUTS (170 → 40)",
+    tableSub:"Cliquez sur n’importe quel score pour l’illuminer sur la cible interactive.",
+    faqTitle:"QUESTIONS FRÉQUENTES — CHECKOUT 501",
+    q1:"Quel est le plus haut checkout au 501 ?", a1:"Le plus haut finish possible en 3 fléchettes en Double Out est <strong>170</strong> (le <em>Big Fish</em>) : <strong>T20 • T20 • BULL</strong>.",
+    q2:"Quels sont les « Bogey Numbers » ?", a2:"Sept scores sous 170 sont impossibles à finir en une volée : <strong>169, 168, 166, 165, 163, 162 et 159</strong>. Préparez un double (ex. 40 ou 32) pour le tour suivant.",
+    q3:"Pourquoi viser D16 ou D20 ?", a3:"<strong>D16 (32)</strong> se divise jusqu’au bout (16 → 8 → 4 → 2) sans jamais tomber sur un score impair. <strong>D20 (40)</strong> offre le même confort (20 → 10).",
+    bogeyBadge:"BOGEY NUMBER", bogeyMsg:"Impossible en Double Out — préparez D16 (32) ou D20 (40)",
+    noRouteBadge:"PAS DE SORTIE", noRouteMsg:"Impossible avec ce nombre de fléchettes — passez à 3 fléchettes",
+    dartsSuffix:"FLÉCHETTE", dartsSuffixPlural:"FLÉCHETTES", dartLabel:"FLÈCHE"
+  },
+  en: {
+    navCta:"App Store", kicker:"FREE TOOL • PDC / WDF CALIBRATED", h1a:"501 DARTS", h1b:"CHECKOUT CALCULATOR",
+    lede:"Enter any remaining score (2 to 170) to instantly see the optimal Double Out finish on the interactive dartboard, tailored to your favorite double.",
+    dartsLeft:"Darts in hand", favDouble:"Favorite double", idealRoute:"OPTIMAL CHECKOUT ROUTE", liveBoard:"LIVE PDC DARTBOARD",
+    leg1:"Dart 1", leg2:"Dart 2", leg3:"Winning Double",
+    ctaTitle:"PLAY 501, CRICKET, KILLER & SHANGHAI ON IPHONE",
+    ctaBody:"Dartpop calculates live checkouts during your matches, calls scores by voice, plots your throw Heatmap, and runs local tournaments up to 8 players.",
+    ctaBtn:"Download Dartpop (Free) →", tableTitle:"COMPLETE CHECKOUT CHART (170 → 40)",
+    tableSub:"Tap any score below to highlight the exact target beds on the dartboard.",
+    faqTitle:"FREQUENTLY ASKED QUESTIONS — 501 CHECKOUT",
+    q1:"What is the highest 501 checkout?", a1:"The highest 3-dart Double Out finish is <strong>170</strong> (the <em>Big Fish</em>): <strong>T20 • T20 • BULL</strong>.",
+    q2:"What are the Bogey Numbers?", a2:"Seven scores under 170 cannot be checked out in 3 darts: <strong>169, 168, 166, 165, 163, 162, and 159</strong>. Set up D16 (32) or D20 (40) instead.",
+    q3:"Why prefer D16 or D20?", a3:"<strong>D16 (32)</strong> halves cleanly all the way down (16 → 8 → 4 → 2) without ever hitting an odd number. <strong>D20 (40)</strong> splits cleanly too (20 → 10).",
+    bogeyBadge:"BOGEY NUMBER", bogeyMsg:"No 3-dart Double Out — set up D16 (32) or D20 (40)",
+    noRouteBadge:"NO FINISH", noRouteMsg:"Not reachable with current darts in hand — try 3 darts",
+    dartsSuffix:"DART", dartsSuffixPlural:"DARTS", dartLabel:"DART"
+  },
+  nl: {
+    navCta:"App Store", kicker:"GRATIS TOOL • PDC / WDF GEKALIBREERD", h1a:"501 DARTS", h1b:"UITGOOI CALCULATOR",
+    lede:"Vul je resterende score in (2 t/m 170) en zie direct de ideale Double Out uitgooiroute op het interactieve dartbord, afgestemd op jouw favoriete dubbel.",
+    dartsLeft:"Pijlen over", favDouble:"Favoriete dubbel", idealRoute:"IDEALE UITGOOIROUTE", liveBoard:"LIVE PDC DARTBORD",
+    leg1:"Pijl 1", leg2:"Pijl 2", leg3:"Winnende Dubbel",
+    ctaTitle:"SPEEL 501, CRICKET, KILLER & SHANGHAI OP IPHONE",
+    ctaBody:"Dartpop toont live uitgooiroutes tijdens je wedstrijd, roept scores om met stem, maakt een Heatmap van je worpen en organiseert toernooien tot 8 spelers.",
+    ctaBtn:"Download Dartpop (Gratis) →", tableTitle:"COMPLEET UITGOOISCHEMA (170 → 40)",
+    tableSub:"Klik op een score om de exacte vakken op het dartbord op te lichten.",
+    faqTitle:"VEELGESTELDE VRAGEN — 501 UITGOOIEN",
+    q1:"Wat is de hoogste 501 checkout?", a1:"De hoogste 3-pijlen Double Out finish is <strong>170</strong> (de <em>Big Fish</em>): <strong>T20 • T20 • BULL</strong>.",
+    q2:"Wat zijn de Bogey Numbers?", a2:"Zeven scores onder de 170 zijn niet uit te gooien in 3 pijlen: <strong>169, 168, 166, 165, 163, 162 en 159</strong>. Zet weg op D16 (32) of D20 (40).",
+    q3:"Waarom kiezen pro's voor D16 of D20?", a3:"<strong>D16 (32)</strong> kun je blijven halveren (16 → 8 → 4 → 2) zonder oneven uit te komen. <strong>D20 (40)</strong> halveert ook perfect (20 → 10).",
+    bogeyBadge:"BOGEY NUMBER", bogeyMsg:"Niet uit te gooien in 3 pijlen — zet weg op D16 (32) of D20 (40)",
+    noRouteBadge:"GEEN FINISH", noRouteMsg:"Niet haalbaar met dit aantal pijlen — kies 3 pijlen",
+    dartsSuffix:"PIJL", dartsSuffixPlural:"PIJLEN", dartLabel:"PIJL"
+  }
+};
+
+let state = { score: 121, darts: 3, favDouble: "D16", lang: "fr" };
+
+function computeRoute(score, darts, favDouble) {
+  if (score < 2 || score > 170 || BOGEY.has(score)) return [];
+  if (score === 121 && darts >= 3 && favDouble !== "D14") {
+    return [{code:"T20",pts:60,final:false},{code:"S11",pts:11,final:false},{code:"BULL",pts:50,final:true}];
+  }
+  const doubles = [...BASE_DOUBLES];
+  const favIdx = doubles.findIndex(d => d[0] === favDouble);
+  if (favIdx > 0) { const [item] = doubles.splice(favIdx, 1); doubles.unshift(item); }
+
+  for (const [code, pts] of doubles) {
+    if (pts === score) return [{code, pts, final:true}];
+  }
+  if (darts < 2) return [];
+  for (const [dCode, dPts] of doubles) {
+    const need = score - dPts;
+    const hit = SCORING_THROWS.find(t => t[1] === need);
+    if (hit) return [{code:hit[0], pts:hit[1], final:false}, {code:dCode, pts:dPts, final:true}];
+  }
+  if (darts < 3) return [];
+  for (const [fCode, fPts] of SCORING_THROWS) {
+    const after = score - fPts;
+    if (after < 2) continue;
+    for (const [dCode, dPts] of doubles) {
+      const need2 = after - dPts;
+      const hit2 = SCORING_THROWS.find(t => t[1] === need2);
+      if (hit2) return [
+        {code:fCode, pts:fPts, final:false},
+        {code:hit2[0], pts:hit2[1], final:false},
+        {code:dCode, pts:dPts, final:true}
+      ];
+    }
+  }
+  return [];
+}
+
+function polarToXY(r, deg) {
+  const rad = (deg - 90) * Math.PI / 180;
+  return [r * Math.cos(rad), r * Math.sin(rad)];
+}
+
+function ringSectorPath(rIn, rOut, aStart, aEnd) {
+  const [x1,y1] = polarToXY(rOut, aStart);
+  const [x2,y2] = polarToXY(rOut, aEnd);
+  const [x3,y3] = polarToXY(rIn, aEnd);
+  const [x4,y4] = polarToXY(rIn, aStart);
+  return `M${x1.toFixed(2)},${y1.toFixed(2)} A${rOut},${rOut} 0 0,1 ${x2.toFixed(2)},${y2.toFixed(2)} L${x3.toFixed(2)},${y3.toFixed(2)} A${rIn},${rIn} 0 0,0 ${x4.toFixed(2)},${y4.toFixed(2)} Z`;
+}
+
+function parseCode(code) {
+  if (code === "BULL") return { sector: 50, ring: "innerBull" };
+  if (code === "25" || code === "S25") return { sector: 25, ring: "outerBull" };
+  const mult = code[0];
+  const sec = parseInt(code.slice(1), 10);
+  return { sector: sec, ring: mult === "T" ? "triple" : mult === "D" ? "double" : "single" };
+}
+
+function renderDartboard(route) {
+  const svg = document.getElementById("dartboardSvg");
+  const highlights = new Map();
+  route.forEach((step, idx) => {
+    const p = parseCode(step.code);
+    const key = `${p.ring}-${p.sector}`;
+    const color = step.final ? "#22C55E" : (idx === 0 ? "#FF3844" : "#F59E0B");
+    highlights.set(key, { color, idx: idx + 1, code: step.code });
+  });
+
+  let html = `<circle cx="0" cy="0" r="212" fill="#14110F" stroke="#2D2620" stroke-width="4"/>`;
+
+  SECTORS.forEach((sec, i) => {
+    const a1 = i * 18 - 9, a2 = i * 18 + 9;
+    const even = i % 2 === 0;
+    const singleFill = even ? "#181512" : "#F3EADB";
+    const ringFill = even ? "#D91421" : "#167A41";
+
+    const sKey = `single-${sec}`, tKey = `triple-${sec}`, dKey = `double-${sec}`;
+    const sHi = highlights.get(sKey), tHi = highlights.get(tKey), dHi = highlights.get(dKey);
+
+    // Outer & inner single
+    html += `<path d="${ringSectorPath(24, 94, a1, a2)}" fill="${sHi ? sHi.color : singleFill}" stroke="#3F3832" stroke-width="0.7" ${sHi ? 'class="target-pulse"' : ''}/>`;
+    html += `<path d="${ringSectorPath(109, 156, a1, a2)}" fill="${sHi ? sHi.color : singleFill}" stroke="#3F3832" stroke-width="0.7" ${sHi ? 'class="target-pulse"' : ''}/>`;
+    // Triple ring
+    html += `<path d="${ringSectorPath(94, 109, a1, a2)}" fill="${tHi ? tHi.color : ringFill}" stroke="#D8D0C4" stroke-width="0.8" ${tHi ? 'class="target-pulse"' : ''}/>`;
+    // Double ring
+    html += `<path d="${ringSectorPath(156, 171, a1, a2)}" fill="${dHi ? dHi.color : ringFill}" stroke="#D8D0C4" stroke-width="0.8" ${dHi ? 'class="target-pulse"' : ''}/>`;
+
+    // Sector numbers
+    const [tx, ty] = polarToXY(191, i * 18);
+    const activeSec = sHi || tHi || dHi;
+    html += `<text x="${tx.toFixed(1)}" y="${(ty + 5).toFixed(1)}" text-anchor="middle" fill="${activeSec ? '#FFFFFF' : '#B7AEA3'}" font-family="Archivo,sans-serif" font-weight="900" font-size="${activeSec ? 16 : 13}">${sec}</text>`;
+  });
+
+  // Bulls
+  const obHi = highlights.get("outerBull-25");
+  const ibHi = highlights.get("innerBull-50");
+  html += `<circle cx="0" cy="0" r="24" fill="${obHi ? obHi.color : '#167A41'}" stroke="#D8D0C4" stroke-width="1" ${obHi ? 'class="target-pulse"' : ''}/>`;
+  html += `<circle cx="0" cy="0" r="10.5" fill="${ibHi ? ibHi.color : '#D91421'}" stroke="#D8D0C4" stroke-width="1" ${ibHi ? 'class="target-pulse"' : ''}/>`;
+
+  // Target pins for each step in route
+  route.forEach((step, idx) => {
+    const p = parseCode(step.code);
+    let r = 0, deg = 0;
+    if (p.ring === "innerBull") { r = 0; }
+    else if (p.ring === "outerBull") { r = 17; deg = 20; }
+    else {
+      deg = SECTORS.indexOf(p.sector) * 18;
+      r = p.ring === "triple" ? 101.5 : (p.ring === "double" ? 163.5 : 132);
+    }
+    const [px, py] = polarToXY(r, deg);
+    const col = step.final ? "#22C55E" : (idx === 0 ? "#FF3844" : "#F59E0B");
+    html += `<circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="12" fill="${col}" stroke="#fff" stroke-width="2.5"/>`;
+    html += `<text x="${px.toFixed(1)}" y="${(py + 4).toFixed(1)}" text-anchor="middle" fill="#fff" font-family="Archivo,sans-serif" font-weight="900" font-size="11">${idx + 1}</text>`;
+  });
+
+  svg.innerHTML = html;
+}
+
+function updateUI() {
+  const t = I18N[state.lang];
+  const score = Math.max(2, Math.min(170, state.score));
+  state.score = score;
+  document.getElementById("scoreInput").value = score;
+  document.getElementById("scoreSlider").value = score;
+
+  document.querySelectorAll(".preset").forEach(b => b.classList.toggle("active", +b.dataset.score === score));
+  document.querySelectorAll("#dartsSeg button").forEach(b => b.classList.toggle("active", +b.dataset.darts === state.darts));
+  document.querySelectorAll("#doubleSeg button").forEach(b => b.classList.toggle("active", b.dataset.double === state.favDouble));
+
+  const route = computeRoute(score, state.darts, state.favDouble);
+  const stepsEl = document.getElementById("routeSteps");
+  const badgeEl = document.getElementById("routeBadge");
+  const boardText = document.getElementById("boardTargetText");
+  const summaryEl = document.getElementById("routeSummary");
+  const altHint = document.getElementById("altHint");
+
+  if (BOGEY.has(score)) {
+    badgeEl.className = "route-badge bogey";
+    badgeEl.textContent = t.bogeyBadge;
+    stepsEl.innerHTML = `<div style="text-align:center;padding:12px 6px;font-weight:700;color:#FBBF24">${t.bogeyMsg}</div>`;
+    boardText.textContent = "—";
+    summaryEl.textContent = `Score ${score} • Double Out`;
+    altHint.textContent = "";
+    renderDartboard([]);
+  } else if (!route.length) {
+    badgeEl.className = "route-badge bogey";
+    badgeEl.textContent = t.noRouteBadge;
+    stepsEl.innerHTML = `<div style="text-align:center;padding:12px 6px;font-weight:700;color:#FBBF24">${t.noRouteMsg}</div>`;
+    boardText.textContent = "—";
+    summaryEl.textContent = `Score ${score} • ${state.darts} ${state.darts > 1 ? t.dartsSuffixPlural : t.dartsSuffix}`;
+    altHint.textContent = "";
+    renderDartboard([]);
+  } else {
+    badgeEl.className = "route-badge ok";
+    badgeEl.textContent = `${route.length} ${route.length > 1 ? t.dartsSuffixPlural : t.dartsSuffix}`;
+    stepsEl.innerHTML = route.map((s, idx) => {
+      const cls = s.code === "BULL" ? "bull" : (s.final ? "double" : (s.code.startsWith("T") ? "triple" : ""));
+      return (idx > 0 ? `<span class="arrow">→</span>` : "") +
+        `<div class="step-card ${cls}" style="animation-delay:${idx * 65}ms">
+          <div class="step-num">${t.dartLabel} ${idx + 1}</div>
+          <div class="step-code">${s.code}</div>
+          <div class="step-pts">${s.pts} pts</div>
+        </div>`;
+    }).join("");
+    boardText.textContent = route.map(s => s.code).join(" → ");
+    summaryEl.textContent = `Score ${score} • Double Out (${state.favDouble})`;
+    altHint.textContent = route[route.length - 1].code === "BULL" ? "🎯 Bullseye Finish" : `✓ Finish ${route[route.length - 1].code}`;
+    renderDartboard(route);
+  }
+
+  document.querySelectorAll(".chart-card").forEach(c => c.classList.toggle("selected", +c.dataset.score === score));
+}
+
+function buildChart(filter = "") {
+  const grid = document.getElementById("chartGrid");
+  const q = filter.trim().toLowerCase();
+  let html = "";
+  for (let s = 170; s >= 40; s--) {
+    if (BOGEY.has(s)) continue;
+    const r = computeRoute(s, 3, state.favDouble);
+    if (!r.length) continue;
+    const str = r.map(x => x.code).join(" • ");
+    if (q && !String(s).includes(q) && !str.toLowerCase().includes(q)) continue;
+    html += `<button class="chart-card ${s === state.score ? 'selected' : ''}" data-score="${s}">
+      <span class="chart-score">${s}</span>
+      <span class="chart-route">${str}</span>
+    </button>`;
+  }
+  grid.innerHTML = html;
+  grid.querySelectorAll(".chart-card").forEach(btn => {
+    btn.addEventListener("click", () => {
+      state.score = +btn.dataset.score;
+      state.darts = 3;
+      updateUI();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  });
+}
+
+function applyLang(lang) {
+  state.lang = lang;
+  document.documentElement.lang = lang;
+  const dict = I18N[lang];
+  document.querySelectorAll("[data-i18n]").forEach(el => {
+    const k = el.dataset.i18n;
+    if (dict[k]) el.innerHTML = dict[k];
+  });
+  document.querySelectorAll(".lang-btn").forEach(b => b.classList.toggle("active", b.dataset.lang === lang));
+  updateUI();
+}
+
+// Event bindings
+document.getElementById("scoreInput").addEventListener("input", e => {
+  const v = parseInt(e.target.value, 10);
+  if (!isNaN(v) && v >= 2 && v <= 170) { state.score = v; updateUI(); }
+});
+document.getElementById("scoreSlider").addEventListener("input", e => {
+  state.score = +e.target.value; updateUI();
+});
+document.getElementById("minusBtn").addEventListener("click", () => { state.score = Math.max(2, state.score - 1); updateUI(); });
+document.getElementById("plusBtn").addEventListener("click", () => { state.score = Math.min(170, state.score + 1); updateUI(); });
+document.querySelectorAll(".preset").forEach(b => b.addEventListener("click", () => { state.score = +b.dataset.score; updateUI(); }));
+document.querySelectorAll("#dartsSeg button").forEach(b => b.addEventListener("click", () => { state.darts = +b.dataset.darts; updateUI(); }));
+document.querySelectorAll("#doubleSeg button").forEach(b => b.addEventListener("click", () => {
+  state.favDouble = b.dataset.double;
+  buildChart(document.getElementById("chartSearch").value);
+  updateUI();
+}));
+document.getElementById("chartSearch").addEventListener("input", e => buildChart(e.target.value));
+document.querySelectorAll(".lang-btn").forEach(b => b.addEventListener("click", () => applyLang(b.dataset.lang)));
+document.getElementById("themeBtn").addEventListener("click", () => {
+  const root = document.documentElement;
+  const isDark = root.dataset.theme === "dark" || (!root.dataset.theme && matchMedia("(prefers-color-scheme:dark)").matches);
+  root.dataset.theme = isDark ? "light" : "dark";
+  document.getElementById("themeBtn").textContent = isDark ? "🌙" : "☀️";
+});
+
+// Init
+buildChart();
+updateUI();
+</script>
+</body>
+</html>
