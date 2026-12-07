@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hafidnes.github.io/dartpop-site/sitemap.xml
