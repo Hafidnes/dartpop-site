@@ -14,9 +14,6 @@
 <link rel="canonical" href="https://hafidnes.github.io/dartpop-site/checkout-501.html">
 <link rel="icon" href="assets/icon.png">
 <link rel="apple-touch-icon" href="assets/touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -332,8 +329,8 @@ footer{margin-top:34px;padding:24px 0 42px;border-top:1px solid var(--line);colo
 </main>
 
 <footer class="wrap">
-  <span>© 2026 Dartpop · Compteur de fléchettes iOS &amp; iPad</span>
-  <div style="display:flex;gap:16px">
+  <span>© 2026 Dartpop · iPhone &amp; iPad</span>
+  <div style="display:flex;gap:16px;flex-wrap:wrap">
     <a href="./">Accueil Dartpop</a>
     <a href="privacy/">Confidentialité</a>
     <a href="support/">Support</a>
@@ -610,6 +607,17 @@ function buildChart(filter = "") {
 }
 
 function applyLang(lang) {
+  const pages = {'fr-FR':'','fr-CA':'fr-ca/','en-US':'en/','en-GB':'en-gb/','nl-NL':'nl/'};
+  const requested = new URLSearchParams(location.search).get('lang');
+  const prefix = requested?.startsWith(lang+'-') && Object.hasOwn(pages,requested) ? pages[requested] : (lang==='fr'?'':lang+'/');
+  const labels = {fr:['Accueil Dartpop','Confidentialité','Assistance'],en:['Dartpop home','Privacy','Support'],nl:['Dartpop','Privacy','Hulp']};
+  document.querySelector('.wordmark').href = prefix+'index.html';
+  document.querySelectorAll('footer a').forEach((a,i)=>{
+    if (i<3) {
+      a.textContent = labels[lang][i];
+      a.href = prefix+['','privacy/','support/'][i]+'index.html';
+    }
+  });
   state.lang = lang;
   document.documentElement.lang = lang;
   const dict = I18N[lang];
@@ -649,7 +657,8 @@ document.getElementById("themeBtn").addEventListener("click", () => {
 
 // Init
 buildChart();
-updateUI();
+const initialLanguage = new URLSearchParams(location.search).get('lang')?.split('-')[0];
+applyLang(['fr','en','nl'].includes(initialLanguage) ? initialLanguage : 'fr');
 </script>
 </body>
 </html>

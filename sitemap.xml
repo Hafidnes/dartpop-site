@@ -1,98 +1,868 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://hafidnes.github.io/dartpop-site/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://hafidnes.github.io/dartpop-site/checkout-501.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://hafidnes.github.io/dartpop-site/de/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://hafidnes.github.io/dartpop-site/de/privacy/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://hafidnes.github.io/dartpop-site/de/support/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://hafidnes.github.io/dartpop-site/en/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://hafidnes.github.io/dartpop-site/en/support/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://hafidnes.github.io/dartpop-site/es/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://hafidnes.github.io/dartpop-site/es/privacy/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://hafidnes.github.io/dartpop-site/es/support/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://hafidnes.github.io/dartpop-site/it/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://hafidnes.github.io/dartpop-site/it/privacy/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://hafidnes.github.io/dartpop-site/it/support/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://hafidnes.github.io/dartpop-site/nl/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://hafidnes.github.io/dartpop-site/privacy/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://hafidnes.github.io/dartpop-site/pt/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://hafidnes.github.io/dartpop-site/pt/privacy/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://hafidnes.github.io/dartpop-site/pt/support/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://hafidnes.github.io/dartpop-site/support/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.8</priority>
-  </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url><loc>https://hafidnes.github.io/dartpop-site/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/privacy/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/privacy/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/privacy/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/privacy/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/privacy/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/privacy/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/privacy/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/privacy/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/privacy/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/privacy/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/privacy/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/privacy/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/privacy/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/privacy/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/privacy/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/support/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/support/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/support/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/support/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/support/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/support/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/support/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/support/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/support/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/support/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/support/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/support/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/support/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/support/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/support/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/support/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/support/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/support/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/fr-ca/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/fr-ca/privacy/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/privacy/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/privacy/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/privacy/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/privacy/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/privacy/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/privacy/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/privacy/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/privacy/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/privacy/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/privacy/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/privacy/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/privacy/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/privacy/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/privacy/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/fr-ca/support/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/support/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/support/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/support/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/support/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/support/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/support/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/support/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/support/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/support/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/support/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/support/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/support/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/support/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/support/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/support/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/support/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/support/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/en/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/en/privacy/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/privacy/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/privacy/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/privacy/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/privacy/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/privacy/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/privacy/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/privacy/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/privacy/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/privacy/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/privacy/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/privacy/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/privacy/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/privacy/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/privacy/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/en/support/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/support/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/support/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/support/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/support/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/support/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/support/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/support/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/support/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/support/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/support/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/support/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/support/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/support/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/support/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/support/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/support/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/support/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/en-gb/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/en-gb/privacy/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/privacy/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/privacy/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/privacy/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/privacy/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/privacy/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/privacy/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/privacy/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/privacy/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/privacy/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/privacy/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/privacy/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/privacy/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/privacy/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/privacy/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/en-gb/support/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/support/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/support/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/support/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/support/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/support/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/support/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/support/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/support/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/support/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/support/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/support/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/support/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/support/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/support/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/support/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/support/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/support/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/de/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/de/privacy/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/privacy/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/privacy/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/privacy/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/privacy/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/privacy/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/privacy/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/privacy/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/privacy/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/privacy/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/privacy/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/privacy/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/privacy/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/privacy/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/privacy/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/de/support/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/support/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/support/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/support/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/support/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/support/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/support/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/support/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/support/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/support/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/support/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/support/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/support/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/support/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/support/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/support/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/support/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/support/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/es/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/es/privacy/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/privacy/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/privacy/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/privacy/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/privacy/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/privacy/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/privacy/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/privacy/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/privacy/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/privacy/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/privacy/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/privacy/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/privacy/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/privacy/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/privacy/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/es/support/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/support/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/support/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/support/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/support/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/support/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/support/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/support/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/support/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/support/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/support/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/support/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/support/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/support/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/support/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/support/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/support/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/support/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/it/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/it/privacy/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/privacy/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/privacy/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/privacy/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/privacy/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/privacy/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/privacy/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/privacy/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/privacy/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/privacy/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/privacy/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/privacy/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/privacy/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/privacy/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/privacy/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/it/support/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/support/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/support/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/support/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/support/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/support/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/support/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/support/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/support/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/support/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/support/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/support/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/support/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/support/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/support/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/support/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/support/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/support/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/pt/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/pt/privacy/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/privacy/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/privacy/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/privacy/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/privacy/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/privacy/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/privacy/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/privacy/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/privacy/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/privacy/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/privacy/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/privacy/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/privacy/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/privacy/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/privacy/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/pt/support/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/support/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/support/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/support/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/support/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/support/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/support/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/support/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/support/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/support/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/support/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/support/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/support/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/support/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/support/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/support/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/support/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/support/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/pt-br/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/pt-br/privacy/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/privacy/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/privacy/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/privacy/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/privacy/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/privacy/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/privacy/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/privacy/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/privacy/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/privacy/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/privacy/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/privacy/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/privacy/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/privacy/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/privacy/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/pt-br/support/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/support/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/support/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/support/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/support/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/support/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/support/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/support/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/support/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/support/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/support/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/support/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/support/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/support/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/support/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/support/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/support/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/support/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/nl/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/nl/privacy/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/privacy/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/privacy/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/privacy/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/privacy/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/privacy/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/privacy/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/privacy/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/privacy/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/privacy/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/privacy/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/privacy/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/privacy/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/privacy/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/privacy/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/nl/support/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/support/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/support/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/support/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/support/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/support/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/support/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/support/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/support/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/support/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/support/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/support/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/support/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/support/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/support/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/support/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/support/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/support/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/no/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/no/privacy/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/privacy/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/privacy/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/privacy/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/privacy/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/privacy/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/privacy/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/privacy/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/privacy/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/privacy/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/privacy/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/privacy/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/privacy/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/privacy/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/privacy/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/no/support/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/support/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/support/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/support/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/support/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/support/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/support/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/support/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/support/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/support/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/support/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/support/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/support/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/support/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/support/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/support/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/support/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/support/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/sv/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/sv/privacy/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/privacy/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/privacy/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/privacy/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/privacy/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/privacy/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/privacy/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/privacy/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/privacy/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/privacy/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/privacy/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/privacy/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/privacy/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/privacy/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/privacy/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/sv/support/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/support/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/support/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/support/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/support/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/support/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/support/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/support/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/support/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/support/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/support/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/support/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/support/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/support/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/support/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/support/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/support/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/support/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/da/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/da/privacy/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/privacy/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/privacy/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/privacy/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/privacy/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/privacy/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/privacy/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/privacy/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/privacy/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/privacy/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/privacy/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/privacy/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/privacy/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/privacy/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/privacy/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/da/support/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/support/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/support/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/support/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/support/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/support/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/support/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/support/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/support/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/support/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/support/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/support/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/support/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/support/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/support/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/support/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/support/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/support/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/pl/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/pl/privacy/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/privacy/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/privacy/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/privacy/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/privacy/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/privacy/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/privacy/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/privacy/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/privacy/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/privacy/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/privacy/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/privacy/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/privacy/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/privacy/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/privacy/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/pl/support/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/support/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/support/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/support/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/support/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/support/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/support/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/support/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/support/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/support/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/support/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/support/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/support/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/support/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/support/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/support/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/support/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/support/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/ja/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/ja/privacy/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/privacy/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/privacy/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/privacy/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/privacy/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/privacy/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/privacy/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/privacy/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/privacy/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/privacy/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/privacy/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/privacy/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/privacy/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/privacy/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/privacy/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/ja/support/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/support/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/support/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/support/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/support/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/support/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/support/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/support/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/support/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/support/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/support/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/support/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/support/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/support/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/support/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/support/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/support/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/support/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/zh-hans/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/zh-hans/privacy/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/privacy/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/privacy/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/privacy/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/privacy/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/privacy/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/privacy/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/privacy/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/privacy/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/privacy/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/privacy/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/privacy/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/privacy/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/privacy/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/privacy/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/privacy/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/zh-hans/support/</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://hafidnes.github.io/dartpop-site/support/"/>
+<xhtml:link rel="alternate" hreflang="fr-CA" href="https://hafidnes.github.io/dartpop-site/fr-ca/support/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://hafidnes.github.io/dartpop-site/en/support/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://hafidnes.github.io/dartpop-site/en-gb/support/"/>
+<xhtml:link rel="alternate" hreflang="de-DE" href="https://hafidnes.github.io/dartpop-site/de/support/"/>
+<xhtml:link rel="alternate" hreflang="es-ES" href="https://hafidnes.github.io/dartpop-site/es/support/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://hafidnes.github.io/dartpop-site/it/support/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://hafidnes.github.io/dartpop-site/pt/support/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://hafidnes.github.io/dartpop-site/pt-br/support/"/>
+<xhtml:link rel="alternate" hreflang="nl-NL" href="https://hafidnes.github.io/dartpop-site/nl/support/"/>
+<xhtml:link rel="alternate" hreflang="no" href="https://hafidnes.github.io/dartpop-site/no/support/"/>
+<xhtml:link rel="alternate" hreflang="sv" href="https://hafidnes.github.io/dartpop-site/sv/support/"/>
+<xhtml:link rel="alternate" hreflang="da" href="https://hafidnes.github.io/dartpop-site/da/support/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://hafidnes.github.io/dartpop-site/pl/support/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://hafidnes.github.io/dartpop-site/ja/support/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hafidnes.github.io/dartpop-site/zh-hans/support/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/dartpop-site/support/"/></url>
+<url><loc>https://hafidnes.github.io/dartpop-site/checkout-501.html</loc></url>
 </urlset>

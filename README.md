@@ -1,17 +1,28 @@
-# dartpop-site
+# Dartpop 2.0 · site statique
 
-Page commerciale de Dartpop (GitHub Pages, racine du dépôt) : français à la racine, anglais, allemand, espagnol, italien et portugais dans `en/`, `de/`, `es/`, `it/`, `pt/`, page d'assistance `support/` dans chaque langue (`support/`, `en/support/`, …) page `privacy/` bilingue français / anglais et une page `<langue>/privacy/` par autre langue (`de/`, `es/`, `it/`, `pt/`).
+Le dépôt contient 16 éditions de la page commerciale, de l’aide et de la politique de confidentialité. Le français de France est à la racine. Le sélecteur conserve la rubrique. La politique à la racine reste bilingue, y compris les liens historiques vers #fr et #en. L’outil indépendant Checkout 501 conserve ses trois langues, français, anglais et néerlandais.
 
-- `index.html` : page autonome (CSS et JS en ligne, police Archivo via Google Fonts). Ouverture avec une cible jouable (301 ou 501, fin libre comme le réglage par défaut de l'app), thèmes clair et sombre, mise en page mobile, respect de « Réduire les animations ».
-- `assets/shots/` (français) et `assets/shots/<langue>/` : captures de l'iPhone 18 Pro Max issues de `DartPop/store/release-next/screenshots/iphone-island/raw/fr-FR` et `raw/en-US`, présentées dans un cadre CSS avec l'îlot.
-- `assets/live/` (français) et `assets/live/<langue>/` : rubrique « Le score vous suit » (version 1.4.0). Bannière du suivi en direct, îlot et widget moyen découpés dans de vraies captures de l'iPhone 18 Pro Max (simulateur réglé dans chaque langue, rencontres de démonstration jouées dans l'app sans drapeau de test, le 25 novembre 2026). Ce sont des découpes d'éléments du système, pas des écrans d'iPhone entiers : pas de cadre.
-- `privacy/` : reprise des textes publiés sur dartpop-support (mise à jour du 16 novembre 2026), qui nomment Apple, RevenueCat, PostHog et Sentry. Même design que la page commerciale, un sommaire par langue, rubriques avec `id` stables (`fr-…`, `en-…`).
-- `de/privacy/`, `es/privacy/`, `it/privacy/`, `pt/privacy/` : une langue par page, produites par `python3 _tools/build_privacy.py` ; le style et le script sont copiés de `privacy/index.html`, le texte est repris tel quel des pages de dartpop-support de la même langue (même date), `id` stables `<langue>-…`. Les pages commerciales et d'assistance de chaque langue y renvoient par un lien relatif.
-- `support/` et `<langue>/support/` : questions d'assistance et contact, produits par `python3 _tools/build_support.py` (textes et libellés de menus tirés du code et du catalogue de chaînes de l'app). L'app ne nomme pas les prestataires de mesure ; cette page non plus.
+## Préparation du 26 décembre 2026
 
-Chaque affirmation de la page est tirée du code de l'app ou de sa fiche App Store vérifiée. Aucun prix n'est écrit : il varie selon le pays.
-Aucune mesure d'audience sur le site, donc aucun bandeau de cookies.
+Ces pages décrivent CounterDart 2.0.0, build 12. La 2.0 est présentée en aperçu. Quand la 2.0 sera disponible sur l’App Store, retirer le bandeau de version et la mention d’aperçu dans build.py puis régénérer les pages. Le texte de la politique 1.7.2 est conservé dans _tools/policy-1.7.2.json et reste accessible dans les pages de confidentialité. Les URL cibles sont regroupées dans [_tools/urls.csv](_tools/urls.csv). Le fichier ne modifie aucun service distant.
 
-Aperçu local : `python3 -m http.server 8742` dans ce dossier, puis http://127.0.0.1:8742/.
+- Les textes produit et les accroches proviennent de la fiche 2.0.0 du projet CounterDart, dans AppStoreAssets/2.0.0/Fiche-App-Store. Les libellés de réglages et de restauration viennent des fichiers Localizable.strings. Le prix est laissé au Store.
+- Les 192 JPEG de assets/v2 proviennent des 192 PNG de screenshots, convertis avec sips à 1 560 px de hauteur, qualité 87. Les cadres et îlots des iPhone figurent déjà dans ces sources. L’icône vient de preview/icon.png. Les anciens dossiers shots et live ne servent plus aux pages.
+- La politique est fondée sur DartpopStore, DeviceSyncService, TelemetryAndConsentService, StoreKitManager et les vues de réglages. PostHog UE nécessite un accord. Sentry UE est actif par défaut et peut être coupé séparément. Comme tout diagnostic embarqué, il ne permet pas de confirmer tous les arrêts imposés par iOS. Le site ne charge aucun de ces SDK.
+- Les durées exactes de conservation des prestataires ne sont pas attestées par le code. Les traductions n’ont pas fait l’objet d’une validation juridique ni d’une relecture indépendante par des locuteurs natifs.
 
-Les pages `de/`, `es/`, `it/`, `pt/` et le menu des langues sont produits par `python3 _tools/build_languages.py` à partir de la page française ; la page anglaise `en/` est maintenue à la main.
+## Maintenance
+
+Modifier les sources dans _tools plutôt que les fichiers index.html générés. Les données produit, les libellés et les huit sections de politique par langue sont respectivement dans product.json, ui.json et privacy.json. Les ancres historiques sont dans legacy.json et build.py. Les styles et interactions sont dans assets/site.css et assets/site.js.
+
+Depuis la racine du dépôt, avec Python 3.9 ou plus récent, lancer successivement
+
+    python3 _tools/build.py
+    python3 _tools/check.py
+    python3 -m http.server 8742 --bind 127.0.0.1
+
+[Aperçu local](http://127.0.0.1:8742/). Les trois anciens scripts de génération appellent désormais le même générateur. Le contrôle statique vérifie les liens, les ancres, le plan du site et la présence des captures.
+
+## Vérifications locales
+
+Chrome, Playwright et axe-core ont servi à tester les 48 pages aux largeurs 320, 390, 640, 900 et 1 280 px. Les analyses automatiques d’accessibilité ont porté sur les versions claire à 1 280 px et sombre à 390 px. Les essais couvrent aussi la démo, les deux galeries, le changement de langue, les liens du calculateur et l’ancienne ancre anglaise. Ces tests ne remplacent pas un essai Safari sur appareil ni une revue complète au lecteur d’écran.

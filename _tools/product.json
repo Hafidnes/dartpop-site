@@ -1,0 +1,530 @@
+{
+  "fr-FR": {
+    "title": "Compteur fléchettes - Dartpop",
+    "promo": "Un 501 à deux en un geste. Touchez la cible pour compter les points, testez la saisie vocale et organisez votre premier tournoi gratuitement.",
+    "intro": "Il vous reste 121 points. Triple 20, simple 11, plein centre. Dartpop vous propose une sortie et recalcule ce qu’il reste à chaque fléchette.",
+    "quick": "Lancez un 501 à deux en un geste, sans créer de compte. Touchez la zone atteinte sur la cible ou utilisez le pavé numérique. Une erreur de saisie ? Annulez le dernier lancer. Si la partie s’interrompt, reprenez-la depuis l’accueil.",
+    "games": [
+      "Jouez au 301, au 501, au Cricket, au Killer ou au Shanghai.",
+      "Organisez une ligue ou un tournoi à élimination directe pour 2 à 8 joueurs.",
+      "Suivez le score du 301 ou du 501 sur l’écran verrouillé des appareils compatibles."
+    ],
+    "training": "Travaillez vos doubles avec Bob’s 27, faites le tour de la cible avec l’Horloge ou entraînez-vous sur Checkout 121. Retrouvez vos impacts sur la cible et suivez votre moyenne sur trois fléchettes.",
+    "free": "Votre premier tournoi, un adversaire débutant et trois saisies vocales sont inclus gratuitement.",
+    "pro": "Un seul achat, sans abonnement, débloque les tournois suivants, les quatre niveaux d’adversaire, la saisie vocale au-delà de l’essai, l’affichage du score sur un second appareil à proximité et l’export CSV. La reconnaissance vocale dépend de la langue et de l’appareil.",
+    "shots": [
+      "Touchez la cible.\nLe score suit.",
+      "121 à finir ?\nVoyez où viser.",
+      "Vos lancers\nà la loupe",
+      "Votre ligue\nde 2 à 8 joueurs",
+      "Cricket, marque\npar marque",
+      "Un geste.\nUn 501 à deux."
+    ],
+    "settings": [
+      "Statistiques d’usage",
+      "Avec votre accord uniquement, pour comprendre les modes de jeu utilisés et les achats.",
+      "Diagnostics de plantage",
+      "Activés par défaut. Vous pouvez les désactiver dans Réglages.",
+      "Restaurer mes achats"
+    ],
+    "sound": [
+      "Réglages",
+      "Effets sonores & vibrations"
+    ]
+  },
+  "fr-CA": {
+    "title": "Compteur fléchettes - Dartpop",
+    "promo": "Une partie de 501 à deux en un toucher. Suivez le pointage, revoyez vos lancers et essayez gratuitement votre premier tournoi.",
+    "intro": "Vous partez de 501 et vous touchez le 20. Inscrivez votre lancer sur la cible et le pointage passe à 481. À l’approche de zéro, Dartpop vous propose une façon de terminer la manche.",
+    "quick": "Démarrez un 501 à deux en un geste, sans créer de compte. Utilisez la cible tactile ou le pavé numérique, annulez un lancer au besoin et reprenez votre partie après une pause.",
+    "games": [
+      "Alternez entre le 301, le 501, le Cricket, le Killer et le Shanghai.",
+      "Réunissez de 2 à 8 joueurs pour une ligue ou un tournoi à élimination directe.",
+      "Suivez le pointage du 301 ou du 501 sur l’écran verrouillé des appareils compatibles."
+    ],
+    "training": "Exercez-vous avec l’Horloge, Bob’s 27 et Checkout 121. Revoyez vos lancers sur la cible et comparez vos moyennes sur trois fléchettes d’une partie à l’autre.",
+    "free": "Le premier tournoi, un adversaire de niveau débutant et trois saisies vocales sont gratuits.",
+    "pro": "Dartpop Pro est un achat unique, sans abonnement. Profitez des tournois suivants, des quatre niveaux d’adversaire et de la saisie vocale après l’essai. Affichez le pointage sur un deuxième appareil à proximité et exportez vos statistiques en CSV. La reconnaissance vocale varie selon la langue et l’appareil.",
+    "shots": [
+      "Touchez la cible.\nLe pointage suit.",
+      "121 à jouer ?\nVoyez où viser.",
+      "Revoyez\nvos lancers",
+      "Une ligue\nde 2 à 8 joueurs",
+      "Vos marques\nde Cricket",
+      "Un 501 à deux\nen un toucher"
+    ],
+    "settings": [
+      "Statistiques d’usage",
+      "Avec votre accord uniquement, pour comprendre les modes de jeu utilisés et les achats.",
+      "Diagnostics de plantage",
+      "Activés par défaut. Vous pouvez les désactiver dans Réglages.",
+      "Restaurer mes achats"
+    ],
+    "sound": [
+      "Réglages",
+      "Effets sonores et vibrations"
+    ]
+  },
+  "en-US": {
+    "title": "Darts Scorekeeper - Dartpop",
+    "promo": "Start a two-player 501 in one tap. Track every throw, see how to finish and run your first tournament for free. Try three voice entries, too.",
+    "intro": "You’re on 501. Hit a single 20, tap it on the board and you’re on 481. As you get closer to zero, Dartpop shows you a way to finish.",
+    "quick": "Play a two-player 501 without creating an account. Enter each dart on the interactive board or keypad. Undo a throw if you tap the wrong number and pick up where you left off after a break.",
+    "games": [
+      "Play 301, 501, Cricket, Killer or Shanghai.",
+      "Set up a league or a knockout tournament for 2 to 8 players.",
+      "Follow your 301 or 501 score on the Lock Screen on supported devices."
+    ],
+    "training": "Practice doubles with Bob’s 27, hit the numbers in order in Around the Clock or work on finishes with Checkout 121. Replay your throws on the board and track your three-dart average across games.",
+    "free": "Your first tournament, a beginner computer opponent and three voice entries are free.",
+    "pro": "One purchase, no subscription. Run more tournaments, play against all four computer levels and keep scoring by voice after the trial. Show the score on a nearby second device and export stats as CSV. Speech recognition depends on your device and language.",
+    "shots": [
+      "Tap the board.\nSee the score.",
+      "121 left?\nSee the finish.",
+      "See where\nyour darts land",
+      "Run a league\nfor 2–8 players",
+      "Keep track\nof Cricket marks",
+      "One tap.\n501 for two."
+    ],
+    "settings": [
+      "Usage statistics",
+      "Only with your consent, to understand game modes and purchases.",
+      "Crash reports",
+      "On by default. You can turn them off in Settings.",
+      "Restore purchases"
+    ],
+    "sound": [
+      "Settings",
+      "Sound effects & haptics"
+    ]
+  },
+  "en-GB": {
+    "title": "Darts Scorer - Dartpop",
+    "promo": "Fancy a leg of 501? Start in one tap, see your next checkout and try a league with friends. Your first tournament is free.",
+    "intro": "121 left and three darts in hand? Try treble 20, single 11 and bull. Dartpop suggests a checkout and updates the total as you enter each dart.",
+    "quick": "Start a two-player 501 in one tap, with no account to set up. Mark your throws on the dartboard or use the keypad. Undo an entry or resume your match after a break.",
+    "games": [
+      "Play 301, 501, Cricket, Killer or Shanghai.",
+      "Organise a league or a knockout for 2 to 8 players.",
+      "Follow 301 and 501 on the Lock Screen on supported devices."
+    ],
+    "training": "Work on your doubles with Bob’s 27, play Around the Clock or practise finishes with Checkout 121. Replay your throws on the board and follow your three-dart average from match to match.",
+    "free": "Try your first tournament, a beginner computer opponent and three voice entries free.",
+    "pro": "A one-off purchase unlocks more tournaments, all four computer levels, voice scoring beyond the trial, a scoreboard on a second device nearby and CSV export. No subscription. Speech recognition varies by language and device.",
+    "shots": [
+      "Tap the board.\nSee the score.",
+      "121 left?\nSee the checkout.",
+      "See where\nyour darts land",
+      "League night\nfor 2–8 players",
+      "Track every\nCricket mark",
+      "One tap.\nA leg of 501."
+    ],
+    "settings": [
+      "Usage statistics",
+      "Only with your consent, to understand game modes and purchases.",
+      "Crash reports",
+      "On by default. You can turn them off in Settings.",
+      "Restore purchases"
+    ],
+    "sound": [
+      "Settings",
+      "Sound effects & haptics"
+    ]
+  },
+  "de-DE": {
+    "title": "Dart Zähler & Rechner: Dartpop",
+    "promo": "Zu zweit mit einem Tipp ins 501 starten. Würfe auf der Scheibe eintragen, Checkout prüfen und das erste Turnier kostenlos spielen.",
+    "intro": "Noch 121 Punkte und drei Darts in der Hand? Triple 20, Single 11 und Bullseye. Dartpop schlägt dir einen Weg zum Finish vor und berechnet nach jedem Wurf den Rest.",
+    "quick": "Starte eine Partie 501 zu zweit mit einem Tipp und ohne Anmeldung. Trag deine Treffer auf der Dartscheibe oder über das Zahlenfeld ein. Du kannst einen Wurf rückgängig machen und die Partie nach einer Pause fortsetzen.",
+    "games": [
+      "Spiele 301, 501, Cricket, Killer oder Shanghai.",
+      "Organisiere eine Liga oder ein K.-o.-Turnier für 2 bis 8 Personen.",
+      "Behalte bei 301 und 501 den Spielstand auf dem Sperrbildschirm kompatibler Geräte im Blick."
+    ],
+    "training": "Übe Doppel mit Bob’s 27, spiele Around the Clock oder trainiere deine Checkouts mit Checkout 121. Sieh dir deine Treffer auf der Scheibe an und verfolge deinen Durchschnitt für drei Darts.",
+    "free": "Das erste Turnier, ein Computergegner für Einsteiger und drei Spracheingaben sind kostenlos.",
+    "pro": "Einmal kaufen, kein Abo. Schalte weitere Turniere, alle vier Spielstärken, die Spracheingabe nach der Testphase, die Anzeige auf einem zweiten Gerät in der Nähe und den CSV-Export frei. Die Spracherkennung hängt von Sprache und Gerät ab.",
+    "shots": [
+      "Scheibe antippen.\nPunkte sehen.",
+      "121 Rest?\nDein Checkout.",
+      "Deine Würfe\nim Überblick",
+      "Deine Liga\nfür 2 bis 8 Spieler",
+      "Cricket leicht\nmitgezählt",
+      "Ein Tipp.\n501 zu zweit."
+    ],
+    "settings": [
+      "Nutzungsstatistiken",
+      "Nur mit deiner Zustimmung, um Spielmodi und Käufe auszuwerten.",
+      "Absturzberichte",
+      "Standardmäßig aktiv. In den Einstellungen deaktivierbar.",
+      "Käufe wiederherstellen"
+    ],
+    "sound": [
+      "Einstellungen",
+      "Soundeffekte & Vibration"
+    ]
+  },
+  "es-ES": {
+    "title": "Contador de dardos - Dartpop",
+    "promo": "Empieza un 501 para dos con un toque. Marca cada tiro en la diana, consulta el cierre y organiza tu primer torneo gratis.",
+    "intro": "Empiezas en 501 y aciertas un 20 sencillo. Toca la diana y verás que te quedan 481. Cuando te acerques a cero, Dartpop te sugerirá cómo cerrar la partida.",
+    "quick": "Empieza un 501 para dos con un toque y sin crear una cuenta. Anota cada dardo en la diana táctil o con el teclado numérico. Si te equivocas, deshaz el último tiro. Puedes retomar la partida después de una pausa.",
+    "games": [
+      "Juega al 301, 501, Cricket, Killer o Shanghai.",
+      "Organiza una liga o un torneo de eliminación directa para 2 a 8 jugadores.",
+      "Sigue el marcador de 301 y 501 en la pantalla de bloqueo de los dispositivos compatibles."
+    ],
+    "training": "Practica los dobles con Bob’s 27, recorre la diana con el Reloj o entrena los cierres con Checkout 121. Revisa tus tiros en la diana y sigue la evolución de tu media de tres dardos.",
+    "free": "El primer torneo, un rival virtual de nivel principiante y tres anotaciones por voz son gratis.",
+    "pro": "Un solo pago, sin suscripción. Desbloquea más torneos, los cuatro niveles del rival virtual, la entrada por voz tras la prueba, el marcador en otro dispositivo cercano y la exportación en CSV. El reconocimiento de voz depende del idioma y del dispositivo.",
+    "shots": [
+      "Toca la diana.\nMira el marcador.",
+      "¿Quedan 121?\nAsí se cierra.",
+      "Tus tiros\nen detalle",
+      "Tu liga para\n2–8 jugadores",
+      "Cada marca\nde Cricket",
+      "Un toque.\nUn 501 para dos."
+    ],
+    "settings": [
+      "Estadísticas de uso",
+      "Solo con tu permiso para analizar el uso de los modos de juego y las compras.",
+      "Informes de fallos",
+      "Activos por defecto. Puedes desactivarlos en Ajustes.",
+      "Restaurar compras"
+    ],
+    "sound": [
+      "Ajustes",
+      "Efectos de sonido y vibración"
+    ]
+  },
+  "it": {
+    "title": "Segnapunti freccette: Dartpop",
+    "promo": "Inizia un 501 in due con un tocco. Segna i tiri sul bersaglio, scopri come chiudere e organizza gratis il tuo primo torneo.",
+    "intro": "Parti da 501 e colpisci il 20 singolo. Tocca il settore sul bersaglio e il punteggio scende a 481. Quando ti avvicini allo zero, Dartpop ti suggerisce come chiudere.",
+    "quick": "Avvia un 501 in due con un tocco, senza creare un account. Registra ogni tiro sul bersaglio o sul tastierino numerico. Puoi annullare l’ultimo lancio e riprendere la partita dopo una pausa.",
+    "games": [
+      "Gioca a 301, 501, Cricket, Killer o Shanghai.",
+      "Organizza un campionato o un torneo a eliminazione diretta da 2 a 8 giocatori.",
+      "Segui il punteggio di 301 e 501 sulla schermata di blocco dei dispositivi compatibili."
+    ],
+    "training": "Esercitati sui doppi con Bob’s 27, completa il giro dell’orologio o prova le chiusure con Checkout 121. Rivedi i tuoi tiri sul bersaglio e segui la media su tre freccette.",
+    "free": "Il primo torneo, un avversario virtuale di livello principiante e tre inserimenti vocali sono gratuiti.",
+    "pro": "Un solo acquisto, senza abbonamento. Sblocca altri tornei, tutti e quattro i livelli dell’avversario, l’inserimento vocale dopo la prova, il punteggio su un secondo dispositivo vicino e l’esportazione CSV. Il riconoscimento vocale dipende dalla lingua e dal dispositivo.",
+    "shots": [
+      "Tocca il bersaglio.\nGuarda i punti.",
+      "Restano 121?\nEcco come chiudere.",
+      "I tuoi tiri\nnel dettaglio",
+      "La tua lega\nda 2 a 8 giocatori",
+      "Tieni il conto\na Cricket",
+      "Un tocco.\nUn 501 in due."
+    ],
+    "settings": [
+      "Statistiche di utilizzo",
+      "Solo con il tuo consenso, per capire quali modalità vengono usate e analizzare gli acquisti.",
+      "Rapporti sugli arresti anomali",
+      "Attivi per impostazione predefinita. Puoi disattivarli nelle impostazioni.",
+      "Ripristina acquisti"
+    ],
+    "sound": [
+      "Impostazioni",
+      "Effetti sonori e vibrazioni"
+    ]
+  },
+  "pt-PT": {
+    "title": "Contador de dardos: Dartpop",
+    "promo": "Comece um 501 a dois com um toque. Registe os lançamentos no alvo, veja como fechar e organize o primeiro torneio gratuitamente.",
+    "intro": "Imagine que começa com 501 pontos e acerta no 20 simples. Toque no alvo e o marcador passa para 481. Quando se aproximar do zero, o Dartpop sugere como fechar.",
+    "quick": "Inicie um 501 a dois com um toque, sem criar conta. Registe os lançamentos no alvo ou no teclado numérico. Pode anular o último lançamento e retomar a partida depois de uma pausa.",
+    "games": [
+      "Jogue 301, 501, Cricket, Killer ou Shanghai.",
+      "Organize uma liga ou um torneio a eliminar para 2 a 8 jogadores.",
+      "Acompanhe o resultado de 301 e 501 no ecrã bloqueado dos dispositivos compatíveis."
+    ],
+    "training": "Pratique os duplos com Bob’s 27, dê a volta ao alvo no Relógio ou treine os fechos com Checkout 121. Reveja os lançamentos no alvo e acompanhe a sua média por três dardos.",
+    "free": "O primeiro torneio, um adversário virtual de nível inicial e três registos por voz são gratuitos.",
+    "pro": "Uma compra única, sem subscrição. Desbloqueie mais torneios, os quatro níveis do adversário, o registo por voz após a experiência, o marcador num segundo dispositivo próximo e a exportação em CSV. O reconhecimento de voz depende do idioma e do dispositivo.",
+    "shots": [
+      "Toque no alvo.\nVeja os pontos.",
+      "Faltam 121?\nVeja como fechar.",
+      "Reveja os seus\nlançamentos",
+      "Uma liga\nde 2 a 8 jogadores",
+      "Cricket, marca\na marca",
+      "Um toque.\nUm 501 a dois."
+    ],
+    "settings": [
+      "Estatísticas de utilização",
+      "Apenas com o seu consentimento, para analisar os modos de jogo e as compras.",
+      "Relatórios de falhas",
+      "Ativos por predefinição. Pode desativá-los nas definições.",
+      "Restaurar compras"
+    ],
+    "sound": [
+      "Definições",
+      "Efeitos sonoros e vibrações"
+    ]
+  },
+  "pt-BR": {
+    "title": "Contador de Dardos: Dartpop",
+    "promo": "Comece um 501 para dois com um toque. Marque os arremessos no alvo, veja como fechar a partida e organize seu primeiro torneio grátis.",
+    "intro": "Você começa com 501 pontos e acerta o 20 simples. Toque no alvo e o placar passa para 481. Quando você se aproxima de zero, o Dartpop sugere como fechar a partida.",
+    "quick": "Comece um 501 para dois com um toque, sem criar conta. Registre os arremessos no alvo ou no teclado numérico. Errou a marcação? Desfaça o último lançamento. Depois de uma pausa, continue de onde parou.",
+    "games": [
+      "Jogue 301, 501, Cricket, Killer ou Shanghai.",
+      "Monte uma liga ou um torneio de eliminação direta para 2 a 8 jogadores.",
+      "Acompanhe o placar de 301 e 501 na tela bloqueada dos aparelhos compatíveis."
+    ],
+    "training": "Treine os setores duplos com Bob’s 27, dê a volta no alvo no modo Relógio ou treine as finalizações com Checkout 121. Reveja seus arremessos no alvo e acompanhe sua média a cada três dardos.",
+    "free": "O primeiro torneio, um adversário virtual iniciante e três registros por voz são grátis.",
+    "pro": "Uma compra única, sem assinatura. Libere mais torneios, os quatro níveis de adversário, o registro por voz após o teste, o placar em um segundo aparelho próximo e a exportação em CSV. O reconhecimento de voz varia conforme o idioma e o aparelho.",
+    "shots": [
+      "Toque no alvo.\nConfira o placar.",
+      "Faltam 121?\nVeja como fechar.",
+      "Reveja seus\narremessos",
+      "Sua liga com\n2 a 8 jogadores",
+      "Acompanhe as\nmarcas do Cricket",
+      "Um toque.\n501 para dois."
+    ],
+    "settings": [
+      "Estatísticas de uso",
+      "Somente com seu consentimento, para analisar os modos de jogo e as compras.",
+      "Relatórios de falhas",
+      "Ativados por padrão. É possível desativá-los nos ajustes.",
+      "Restaurar compras"
+    ],
+    "sound": [
+      "Ajustes",
+      "Efeitos sonoros e vibrações"
+    ]
+  },
+  "nl-NL": {
+    "title": "Dart Counter - Dartpop",
+    "promo": "Start met één tik een potje 501 voor twee. Tik je worpen aan op het bord, bekijk de uitgooiroute en speel je eerste toernooi gratis.",
+    "intro": "Je begint op 501 en gooit een enkele 20. Tik het vak op het bord aan en je staat op 481. Zodra je kunt uitgooien, laat Dartpop zien hoe.",
+    "quick": "Start met één tik een potje 501 voor twee, zonder account. Voer je worpen in op het dartbord of met de cijfertoetsen. Verkeerd getikt? Maak de laatste worp ongedaan. Na een pauze ga je verder waar je gebleven was.",
+    "games": [
+      "Speel 301, 501, Cricket, Killer of Shanghai.",
+      "Organiseer een competitie of knock-outtoernooi voor 2 tot 8 spelers.",
+      "Volg de stand bij 301 en 501 op het toegangsscherm van ondersteunde apparaten."
+    ],
+    "training": "Oefen dubbels met Bob’s 27, ga het bord rond met Around the Clock of train je finishes met Checkout 121. Bekijk je worpen op het bord en volg je gemiddelde per drie pijlen.",
+    "free": "Je eerste toernooi, een computertegenstander op beginnersniveau en drie worpen via spraakinvoer zijn gratis.",
+    "pro": "Eén aankoop, geen abonnement. Speel meer toernooien, kies uit vier niveaus, blijf na de proefperiode je worpen inspreken, toon de stand op een tweede apparaat in de buurt en exporteer statistieken als CSV. Spraakherkenning is afhankelijk van je taal en apparaat.",
+    "shots": [
+      "Tik op het bord.\nBekijk de score.",
+      "Nog 121?\nZo gooi je uit.",
+      "Bekijk waar\nje pijlen landen",
+      "Een competitie\nvoor 2–8 spelers",
+      "Houd je\nCricket-scores bij",
+      "Eén tik.\nSamen 501."
+    ],
+    "settings": [
+      "Gebruiksstatistieken",
+      "Alleen met jouw toestemming, om het gebruik van spelmodi en aankopen te analyseren.",
+      "Crashrapporten",
+      "Standaard aan. Je kunt ze uitschakelen in Instellingen.",
+      "Aankopen herstellen"
+    ],
+    "sound": [
+      "Instellingen",
+      "Geluidseffecten & trillingen"
+    ]
+  },
+  "no": {
+    "title": "Dartteller - Dartpop",
+    "promo": "Start en 501-kamp for to med ett trykk. Før poeng på skiven, se hvordan du kan gå ut, og spill den første turneringen gratis.",
+    "intro": "Du starter på 501 og treffer enkel 20. Trykk på feltet på skiven, så står det 481 igjen. Når du kan gå ut, foreslår Dartpop hvilke felt du kan sikte på.",
+    "quick": "Start en 501-kamp for to med ett trykk, uten å opprette en konto. Registrer kastene på skiven eller med talltastene. Du kan angre det siste kastet og fortsette kampen etter en pause.",
+    "games": [
+      "Spill 301, 501, Cricket, Killer eller Shanghai.",
+      "Sett opp en liga eller en utslagsturnering for 2 til 8 spillere.",
+      "Følg stillingen i 301 og 501 på låst skjerm på enheter som støtter det."
+    ],
+    "training": "Øv på dobler med Bob’s 27, spill rundt hele skiven eller tren på avslutninger med Checkout 121. Se hvor pilene traff, og følg snittet per tre piler fra kamp til kamp.",
+    "free": "Den første turneringen, en datamotstander på nybegynnernivå og tre registreringer med stemmen er gratis.",
+    "pro": "Ett kjøp uten abonnement gir flere turneringer, alle fire nivåene, videre registrering med stemmen, visning av poeng på en annen enhet i nærheten og eksport til CSV. Talegjenkjenning avhenger av språk og enhet.",
+    "shots": [
+      "Trykk på skiven.\nSe poengene.",
+      "121 igjen?\nSlik går du ut.",
+      "Se hvor\npilene treffer",
+      "Din egen liga\nfor 2–8 spillere",
+      "Hold oversikt\ni Cricket",
+      "Ett trykk.\n501 for to."
+    ],
+    "settings": [
+      "Bruksstatistikk",
+      "Kun med samtykke, for å forstå bruk av spillmoduser og kjøp.",
+      "Krasjrapporter",
+      "På som standard. Du kan slå dem av i Innstillinger.",
+      "Gjenopprett kjøp"
+    ],
+    "sound": [
+      "Innstillinger",
+      "Lyd og vibrasjon"
+    ]
+  },
+  "sv": {
+    "title": "Darträknare - Dartpop",
+    "promo": "Starta en 501-match för två med ett tryck. Markera kasten på tavlan, se hur du går ut och spela din första turnering gratis.",
+    "intro": "Du börjar på 501 och träffar enkel 20. Tryck på fältet på tavlan så har du 481 kvar. När det är dags att gå ut visar Dartpop ett förslag.",
+    "quick": "Starta en 501-match för två med ett tryck, utan att skapa konto. Markera kasten på tavlan eller använd siffertangenterna. Du kan ångra det senaste kastet och fortsätta matchen efter en paus.",
+    "games": [
+      "Spela 301, 501, Cricket, Killer eller Shanghai.",
+      "Ordna en liga eller en utslagsturnering för 2 till 8 spelare.",
+      "Följ ställningen i 301 och 501 på låsskärmen på enheter som stöds."
+    ],
+    "training": "Öva på dubblar med Bob’s 27, spela Klockan eller träna på att gå ut med Checkout 121. Se var pilarna träffade och följ ditt snitt per tre pilar från match till match.",
+    "free": "Din första turnering, en datormotståndare på nybörjarnivå och tre röstinmatningar är gratis.",
+    "pro": "Ett engångsköp utan abonnemang ger dig fler turneringar, alla fyra nivåer, fortsatt röstinmatning, poängvisning på en annan enhet i närheten och export till CSV. Taligenkänning beror på språk och enhet.",
+    "shots": [
+      "Tryck på tavlan.\nSe poängen.",
+      "121 kvar?\nSå går du ut.",
+      "Se var\npilarna träffar",
+      "Din egen liga\nför 2–8 spelare",
+      "Håll koll\npå Cricket",
+      "Ett tryck.\n501 för två."
+    ],
+    "settings": [
+      "Användningsstatistik",
+      "Bara med ditt samtycke för att förstå hur spellägen används och köp görs.",
+      "Kraschrapporter",
+      "På som standard. Du kan stänga av dem i Inställningar.",
+      "Återställ köp"
+    ],
+    "sound": [
+      "Inställningar",
+      "Ljudeffekter & vibrationer"
+    ]
+  },
+  "da": {
+    "title": "Darttæller - Dartpop",
+    "promo": "Start en 501-kamp for to med ét tryk. Markér kastene på skiven, se hvordan du lukker, og spil din første turnering gratis.",
+    "intro": "Du starter på 501 og rammer en enkelt 20’er. Tryk på feltet på skiven, så har du 481 tilbage. Når du kan lukke, viser Dartpop et forslag.",
+    "quick": "Start en 501-kamp for to med ét tryk uden at oprette en konto. Registrer dine kast på skiven eller med taltasterne. Du kan fortryde det sidste kast og fortsætte kampen efter en pause.",
+    "games": [
+      "Spil 301, 501, Cricket, Killer eller Shanghai.",
+      "Opret en liga eller en knockoutturnering for 2 til 8 spillere.",
+      "Følg stillingen i 301 og 501 på låseskærmen på understøttede enheder."
+    ],
+    "training": "Øv dig på doubler med Bob’s 27, spil Jorden rundt eller træn lukninger med Checkout 121. Se, hvor pilene ramte, og følg dit gennemsnit pr. tre pile fra kamp til kamp.",
+    "free": "Den første turnering, en computermodstander på begynderniveau og tre stemmeregistreringer er gratis.",
+    "pro": "Et engangskøb uden abonnement giver flere turneringer, alle fire niveauer, fortsat stemmeregistrering, visning af stillingen på en anden enhed i nærheden og eksport til CSV. Talegenkendelse afhænger af sprog og enhed.",
+    "shots": [
+      "Tryk på skiven.\nSe dine point.",
+      "121 tilbage?\nSådan lukker du.",
+      "Se hvor\npilene rammer",
+      "Din egen liga\nfor 2–8 spillere",
+      "Hold styr\npå Cricket",
+      "Ét tryk.\n501 for to."
+    ],
+    "settings": [
+      "Brugsstatistik",
+      "Kun med dit samtykke for at forstå brugen af spiltilstande og køb.",
+      "Fejlrapporter",
+      "Slået til som standard. Kan slås fra i Indstillinger.",
+      "Gendan køb"
+    ],
+    "sound": [
+      "Indstillinger",
+      "Lydeffekter & vibrationer"
+    ]
+  },
+  "pl": {
+    "title": "Licznik do darta - Dartpop",
+    "promo": "Zacznij grę w 501 we dwoje jednym stuknięciem. Zaznaczaj trafienia na tarczy, sprawdzaj możliwe zakończenia i rozegraj pierwszy turniej za darmo.",
+    "intro": "Zaczynasz od 501 punktów. Trafiasz w pojedynczą dwudziestkę, zaznaczasz ją na tarczy i zostaje 481. Kiedy możesz zakończyć lega, Dartpop podpowiada, w które pola celować.",
+    "quick": "Jednym stuknięciem rozpoczniesz grę w 501 dla dwóch osób. Nie musisz zakładać konta. Zaznaczaj trafienia na tarczy lub używaj klawiatury numerycznej. Możesz cofnąć ostatni rzut i wrócić do gry po przerwie.",
+    "games": [
+      "Graj w 301, 501, Cricket, Killer lub Shanghai.",
+      "Zorganizuj ligę lub turniej pucharowy dla 2–8 graczy.",
+      "Śledź wyniki 301 i 501 na ekranie blokady obsługiwanych urządzeń."
+    ],
+    "training": "Ćwicz rzuty w podwójne pola w Bob’s 27, zagraj w Zegar lub trenuj końcówki w Checkout 121. Odtwarzaj rzuty na tarczy i porównuj średnią z trzech lotek w kolejnych meczach.",
+    "free": "Pierwszy turniej, wirtualny przeciwnik na poziomie początkującym i trzy głosowe zapisy rzutów są bezpłatne.",
+    "pro": "Jeden zakup bez abonamentu odblokowuje kolejne turnieje, wszystkie cztery poziomy przeciwnika, dalsze wpisywanie głosowe, wyświetlanie wyniku na drugim urządzeniu w pobliżu i eksport CSV. Rozpoznawanie mowy zależy od języka i urządzenia.",
+    "shots": [
+      "Dotknij tarczy.\nSprawdź wynik.",
+      "Zostało 121?\nTak zakończysz grę.",
+      "Zobacz, gdzie\ntrafiają lotki",
+      "Liga dla\n2–8 graczy",
+      "Śledź trafienia\nw grze Cricket",
+      "Jedno stuknięcie.\n501 dla dwojga."
+    ],
+    "settings": [
+      "Statystyki użytkowania",
+      "Tylko za Twoją zgodą, aby analizować tryby gry i zakupy.",
+      "Raporty o awariach",
+      "Domyślnie włączone. Możesz je wyłączyć w ustawieniach.",
+      "Przywróć zakupy"
+    ],
+    "sound": [
+      "Ustawienia",
+      "Efekty dźwiękowe i wibracje"
+    ]
+  },
+  "ja": {
+    "title": "ダーツスコア計算 - Dartpop",
+    "promo": "ワンタップで2人の501を開始。ボードの当たった場所をタップして残り点数を確認。初回の大会と3回の音声入力を無料で試せます。",
+    "intro": "501でシングル20に命中。ボードの20をタップすると、残りは481点。上がれる点数になると、Dartpopが狙う場所を提案します。",
+    "quick": "アカウント登録は不要です。ワンタップで2人の501を開始。ボード上で当たった場所をタップするか、テンキーで入力します。入力を間違えたら直前の1投を取り消せます。中断した試合はホームから再開できます。",
+    "games": [
+      "301、501、クリケット、キラー、シャンハイをプレイ。",
+      "2〜8人でリーグ戦や勝ち抜きトーナメントを開催。",
+      "対応端末ではロック画面で301と501のスコアを確認。"
+    ],
+    "training": "Bob’s 27でダブルを狙い、アラウンド・ザ・クロックで数字を順番に練習。Checkout 121では上がり方を試せます。ボード上で着弾位置を振り返り、3投平均の推移を確認しましょう。",
+    "free": "初回の大会、初級のコンピューター対戦、3回の音声入力は無料です。",
+    "pro": "一度の購入で、2回目以降の大会、全4段階のコンピューター対戦、無料体験後の音声入力、近くにある別の端末へのスコア表示、統計のCSV書き出しが使えます。月額料金はかかりません。音声認識の対応状況は言語と端末によって異なります。",
+    "shots": [
+      "ボードをタップ。\n残り点数を確認",
+      "残り121点。\n上がり方を確認",
+      "ダーツの\n着弾位置を分析",
+      "2〜8人で\nリーグ戦を開催",
+      "クリケットの\nマークを記録",
+      "ワンタップで\n2人の501を開始"
+    ],
+    "settings": [
+      "使用統計",
+      "ゲームモードの利用状況と購入状況を分析するため、同意した場合のみ送信します。",
+      "クラッシュレポート",
+      "初期設定はオンです。設定でオフにできます。",
+      "購入を復元"
+    ],
+    "sound": [
+      "設定",
+      "効果音とバイブレーション"
+    ]
+  },
+  "zh-Hans": {
+    "title": "飞镖计分器 - Dartpop",
+    "promo": "轻点一下就能开始双人 501 对局。在靶盘上点选落点，查看剩余分数和收镖路线。首次锦标赛和三次语音输入均可免费体验。",
+    "intro": "从 501 分开始，第一镖投中单倍 20。在靶盘上轻点对应区域，剩余分数就变成 481。进入收镖范围后，Dartpop 会给出一条收镖路线，帮你决定下一镖瞄准哪里。",
+    "quick": "不用注册账号，轻点一下就能开始双人 501。你可以直接在靶盘上标记落点，也可以用数字键盘录入。点错了就撤销上一镖，休息后还能从首页继续比赛。",
+    "games": [
+      "可选 301、501、Cricket、Killer 和 Shanghai。",
+      "为 2 至 8 名玩家创建循环联赛或单败淘汰赛。",
+      "在支持的设备上，可从锁定屏幕查看 301 和 501 的比分。"
+    ],
+    "training": "用 Bob’s 27 练习双倍区，按顺序绕靶练习，或用 Checkout 121 尝试不同的收镖方式。回放投镖记录，查看落点分布，对比每场比赛的三镖平均分。",
+    "free": "首次锦标赛、初级电脑对手和三次语音输入均可免费体验。",
+    "pro": "一次购买，无需订阅。解锁后续锦标赛、全部四档电脑对手、试用结束后的语音输入、在附近另一台设备上显示比分，以及将统计数据导出为 CSV 的功能。语音识别的可用性取决于语言和设备。",
+    "shots": [
+      "点选落点\n即刻算分",
+      "还剩 121 分？\n看看怎么收镖",
+      "查看每一镖\n落在哪里",
+      "2 至 8 人\n一起打联赛",
+      "轻松记录\nCricket 命中数",
+      "轻点一下\n双人开局 501"
+    ],
+    "settings": [
+      "使用统计数据",
+      "仅在您同意后收集，用于了解游戏模式的使用情况及购买情况。",
+      "崩溃报告",
+      "默认开启，可在设置中关闭。",
+      "恢复购买"
+    ],
+    "sound": [
+      "设置",
+      "音效与振动"
+    ]
+  }
+}

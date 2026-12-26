@@ -1,0 +1,17 @@
+locale,marketingUrl,supportUrl,privacyPolicyUrl
+fr-FR,https://hafidnes.github.io/dartpop-site/,https://hafidnes.github.io/dartpop-site/support/,https://hafidnes.github.io/dartpop-site/privacy/
+fr-CA,https://hafidnes.github.io/dartpop-site/fr-ca/,https://hafidnes.github.io/dartpop-site/fr-ca/support/,https://hafidnes.github.io/dartpop-site/fr-ca/privacy/
+en-US,https://hafidnes.github.io/dartpop-site/en/,https://hafidnes.github.io/dartpop-site/en/support/,https://hafidnes.github.io/dartpop-site/en/privacy/
+en-GB,https://hafidnes.github.io/dartpop-site/en-gb/,https://hafidnes.github.io/dartpop-site/en-gb/support/,https://hafidnes.github.io/dartpop-site/en-gb/privacy/
+de-DE,https://hafidnes.github.io/dartpop-site/de/,https://hafidnes.github.io/dartpop-site/de/support/,https://hafidnes.github.io/dartpop-site/de/privacy/
+es-ES,https://hafidnes.github.io/dartpop-site/es/,https://hafidnes.github.io/dartpop-site/es/support/,https://hafidnes.github.io/dartpop-site/es/privacy/
+it,https://hafidnes.github.io/dartpop-site/it/,https://hafidnes.github.io/dartpop-site/it/support/,https://hafidnes.github.io/dartpop-site/it/privacy/
+pt-PT,https://hafidnes.github.io/dartpop-site/pt/,https://hafidnes.github.io/dartpop-site/pt/support/,https://hafidnes.github.io/dartpop-site/pt/privacy/
+pt-BR,https://hafidnes.github.io/dartpop-site/pt-br/,https://hafidnes.github.io/dartpop-site/pt-br/support/,https://hafidnes.github.io/dartpop-site/pt-br/privacy/
+nl-NL,https://hafidnes.github.io/dartpop-site/nl/,https://hafidnes.github.io/dartpop-site/nl/support/,https://hafidnes.github.io/dartpop-site/nl/privacy/
+no,https://hafidnes.github.io/dartpop-site/no/,https://hafidnes.github.io/dartpop-site/no/support/,https://hafidnes.github.io/dartpop-site/no/privacy/
+sv,https://hafidnes.github.io/dartpop-site/sv/,https://hafidnes.github.io/dartpop-site/sv/support/,https://hafidnes.github.io/dartpop-site/sv/privacy/
+da,https://hafidnes.github.io/dartpop-site/da/,https://hafidnes.github.io/dartpop-site/da/support/,https://hafidnes.github.io/dartpop-site/da/privacy/
+pl,https://hafidnes.github.io/dartpop-site/pl/,https://hafidnes.github.io/dartpop-site/pl/support/,https://hafidnes.github.io/dartpop-site/pl/privacy/
+ja,https://hafidnes.github.io/dartpop-site/ja/,https://hafidnes.github.io/dartpop-site/ja/support/,https://hafidnes.github.io/dartpop-site/ja/privacy/
+zh-Hans,https://hafidnes.github.io/dartpop-site/zh-hans/,https://hafidnes.github.io/dartpop-site/zh-hans/support/,https://hafidnes.github.io/dartpop-site/zh-hans/privacy/

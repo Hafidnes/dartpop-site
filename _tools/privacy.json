@@ -1,0 +1,546 @@
+{
+  "fr-FR": [
+    [
+      "Vos parties et iCloud",
+      "Dartpop enregistre les profils des joueurs, les scores, les lancers et les tournois sur votre appareil. La synchronisation iCloud est activée par défaut. Si iCloud est disponible, certains réglages et jusqu’à 30 résultats récents peuvent être copiés dans votre compte Apple. Désactivez iCloud dans les réglages de Dartpop pour arrêter les prochains enregistrements. Les copies existantes restent dans iCloud."
+    ],
+    [
+      "Partage et écran verrouillé",
+      "Le partage local est désactivé au départ. Le jumelage par code permet de transmettre les noms et les données de la partie à un appareil à proximité. Le suivi en direct peut afficher noms et scores sur l’écran verrouillé. Vous choisissez les destinataires des cartes et fichiers CSV que vous partagez."
+    ],
+    [
+      "Saisie vocale",
+      "Si vous activez la dictée, Dartpop utilise le micro et la reconnaissance vocale d’Apple. Selon la langue et l’appareil, Apple peut traiter l’audio sur ses serveurs. Seuls les lancers sont ajoutés à l’historique, sans audio ni transcription. Vous pouvez retirer les autorisations dans les réglages système."
+    ],
+    [
+      "Achat unique",
+      "Apple traite le paiement. Dartpop vérifie et restaure votre accès à Pro avec StoreKit, sans recevoir vos coordonnées bancaires. Les compteurs des essais gratuits restent sur l’appareil."
+    ],
+    [
+      "Statistiques d’usage",
+      "PostHog (UE) ne démarre qu’avec votre accord. Pour comprendre l’usage de l’app, Dartpop transmet un identifiant aléatoire, des informations sur la version et l’appareil et une sélection d’événements liés aux modes de jeu, aux étapes des parties, à l’offre Pro, aux achats et aux restaurations. Aucun profil de personne, enregistrement de session, nom de joueur, son ou transcription. Vous pouvez refuser ou retirer votre accord dans Réglages."
+    ],
+    [
+      "Diagnostics de plantage",
+      "Sentry (UE) est activé par défaut pour identifier les plantages. Les rapports filtrés incluent des détails techniques tels que la version, le type d’erreur et la pile d’appels. Vous pouvez désactiver les diagnostics dans Réglages indépendamment des statistiques. Dartpop n’utilise pas ces données pour le ciblage publicitaire."
+    ],
+    [
+      "Prestataires et conservation",
+      "Les données locales restent sur l’appareil jusqu’à leur suppression ou celle de l’app. Gérez les copies iCloud et les exports séparément. La conservation des données techniques dépend des réglages et politiques des prestataires. Le traitement peut avoir lieu hors de votre pays. Ce site est hébergé sur GitHub Pages et n’exécute ni PostHog ni Sentry."
+    ],
+    [
+      "Vos choix et vos droits",
+      "Vous pouvez modifier vos choix dans l’app. Pour demander l’accès à vos données, leur rectification ou leur suppression, contactez l’éditeur de Dartpop."
+    ]
+  ],
+  "en-US": [
+    [
+      "Your games and iCloud",
+      "Dartpop saves player profiles, scores, throws and tournaments on your device. iCloud sync is on by default. When iCloud is available, some settings and up to 30 recent results may be copied to your Apple Account. Turn off iCloud in Dartpop settings to stop future saves. Existing copies stay in iCloud."
+    ],
+    [
+      "Sharing and the Lock Screen",
+      "Local sharing starts off. Pairing by code lets you send player names and game data to a nearby device. Live Activities may show names and scores on the Lock Screen. You choose who receives the cards and CSV files you share."
+    ],
+    [
+      "Voice entry",
+      "Optional dictation uses the microphone and Apple speech recognition. Depending on your language and device, Apple may process audio on its servers. Only throws are saved in game history, without recordings or transcripts. Revoke permissions in system settings at any time."
+    ],
+    [
+      "One-time purchase",
+      "Apple handles payments. Dartpop uses StoreKit to check and restore Pro access without receiving your bank details. Free trial counters stay on your device."
+    ],
+    [
+      "Usage analytics",
+      "PostHog (EU) starts only with your consent. To understand app use, Dartpop sends a random identifier, version and device information and selected events covering game modes, match stages, Pro offer views, purchases and restores. No person profiles, session recordings, player names, audio or transcripts. You can decline or withdraw consent in Settings."
+    ],
+    [
+      "Crash diagnostics",
+      "Sentry (EU) is on by default to diagnose crashes. Filtered reports include technical details such as app version, error type and stack trace. You can disable diagnostics in Settings independently of analytics. Dartpop does not use this data for ad targeting."
+    ],
+    [
+      "Providers and retention",
+      "Local data remains until you delete it or the app. Manage iCloud copies and exports separately. Technical data retention depends on provider settings and policies. Processing may occur outside your country. This site is hosted on GitHub Pages and runs neither PostHog nor Sentry."
+    ],
+    [
+      "Your choices and rights",
+      "You can change your choices in the app. To request access to your data, corrections or deletion, contact the publisher of Dartpop."
+    ]
+  ],
+  "de-DE": [
+    [
+      "Spiele und iCloud",
+      "Dartpop speichert Spielerprofile, Punkte, Würfe und Turniere auf deinem Gerät. Die iCloud-Synchronisierung ist standardmäßig aktiv. Wenn iCloud verfügbar ist, können einige Einstellungen und bis zu 30 aktuelle Ergebnisse in deinem Apple Account gespeichert werden. Schalte iCloud in den Dartpop-Einstellungen aus, um weitere Kopien zu verhindern. Bestehende Kopien bleiben erhalten."
+    ],
+    [
+      "Teilen und Sperrbildschirm",
+      "Die lokale Freigabe ist anfangs ausgeschaltet. Per Kopplungscode kannst du Namen und Spieldaten an ein Gerät in der Nähe senden. Live-Aktivitäten können Namen und Punkte auf dem Sperrbildschirm zeigen. Du bestimmst, wer Karten und CSV-Dateien erhält."
+    ],
+    [
+      "Spracheingabe",
+      "Die optionale Spracheingabe nutzt das Mikrofon und Apples Spracherkennung. Je nach Sprache und Gerät verarbeitet Apple Audiodaten eventuell auf eigenen Servern. Im Verlauf bleiben nur die Würfe, keine Aufnahmen oder Transkripte. Berechtigungen kannst du in den Systemeinstellungen entziehen."
+    ],
+    [
+      "Einmalkauf",
+      "Apple wickelt die Zahlung ab. Dartpop prüft und reaktiviert Pro über StoreKit, ohne deine Bankdaten zu erhalten. Die Zähler für kostenlose Tests bleiben auf dem Gerät."
+    ],
+    [
+      "Nutzungsstatistik",
+      "PostHog (EU) startet nur mit deiner Einwilligung. Zur Nutzungsanalyse sendet Dartpop eine zufällige Kennung, Versions- und Gerätedaten sowie ausgewählte Ereignisse zu Spielmodi, Spielverlauf, Pro-Angebot, Käufen und Wiederherstellungen. Keine Personenprofile, Sitzungsaufzeichnungen, Spielernamen, Audiodaten oder Transkripte. Du kannst ablehnen oder die Einwilligung in den Einstellungen widerrufen."
+    ],
+    [
+      "Absturzdiagnose",
+      "Sentry (EU) ist zur Absturzdiagnose standardmäßig aktiv. Gefilterte Berichte enthalten technische Angaben wie Version, Fehlertyp und Aufrufliste. Die Diagnose lässt sich in den Einstellungen unabhängig von der Statistik ausschalten. Dartpop nutzt diese Daten nicht für gezielte Werbung."
+    ],
+    [
+      "Anbieter und Speicherdauer",
+      "Lokale Daten bleiben, bis du sie oder die App löschst. Verwalte iCloud-Kopien und Exporte separat. Die Speicherdauer technischer Daten richtet sich nach den Einstellungen und Richtlinien der Anbieter. Die Verarbeitung kann außerhalb deines Landes erfolgen. Diese Website läuft auf GitHub Pages ohne PostHog oder Sentry."
+    ],
+    [
+      "Deine Rechte",
+      "Du kannst deine Auswahl in der App ändern. Für Auskunft, Berichtigung oder Löschung deiner Daten wende dich an den Herausgeber von Dartpop."
+    ]
+  ],
+  "es-ES": [
+    [
+      "Partidas y iCloud",
+      "Dartpop guarda perfiles, puntos, lanzamientos y torneos en el dispositivo. La sincronización con iCloud está activada por defecto. Si iCloud está disponible, se pueden copiar algunos ajustes y hasta 30 resultados recientes en tu cuenta de Apple. Desactiva iCloud en los ajustes de Dartpop para detener las próximas copias. Las existentes se conservan."
+    ],
+    [
+      "Compartir y pantalla bloqueada",
+      "El uso compartido local está desactivado al principio. Al enlazar un dispositivo cercano mediante un código, puedes enviarle nombres y datos de la partida. Las actividades en directo pueden mostrar nombres y puntos en la pantalla bloqueada. Tú decides con quién compartes tarjetas y archivos CSV."
+    ],
+    [
+      "Entrada por voz",
+      "El dictado opcional utiliza el micrófono y el reconocimiento de voz de Apple. Según el idioma y el dispositivo, Apple puede procesar el audio en sus servidores. El historial guarda los lanzamientos, sin grabaciones ni transcripciones. Puedes retirar los permisos en los ajustes del sistema."
+    ],
+    [
+      "Compra única",
+      "Apple gestiona el pago. Dartpop verifica y restaura el acceso a Pro con StoreKit sin recibir tus datos bancarios. Los contadores de las pruebas gratuitas se guardan en el dispositivo."
+    ],
+    [
+      "Estadísticas de uso",
+      "PostHog (UE) solo se inicia con tu consentimiento. Para analizar el uso, Dartpop envía un identificador aleatorio, información de versión y dispositivo y eventos seleccionados sobre modos de juego, fases de la partida, oferta Pro, compras y restauraciones. Sin perfiles personales, grabaciones de sesiones, nombres de jugadores, audio ni transcripciones. Puedes rechazar o retirar tu consentimiento en Ajustes."
+    ],
+    [
+      "Diagnóstico de fallos",
+      "Sentry (UE) está activado por defecto para diagnosticar fallos. Los informes filtrados incluyen datos técnicos como la versión, el tipo de error y la pila de llamadas. Puedes desactivar el diagnóstico en Ajustes independientemente de las estadísticas. Dartpop no utiliza estos datos para publicidad dirigida."
+    ],
+    [
+      "Proveedores y conservación",
+      "Los datos locales se conservan hasta que los borres o elimines la app. Gestiona las copias de iCloud y las exportaciones por separado. La conservación de datos técnicos depende de los ajustes y políticas de los proveedores. El tratamiento puede realizarse fuera de tu país. Este sitio se aloja en GitHub Pages y no ejecuta PostHog ni Sentry."
+    ],
+    [
+      "Tus opciones y derechos",
+      "Puedes cambiar tus preferencias en la app. Para solicitar acceso, rectificación o supresión de tus datos, contacta con el editor de Dartpop."
+    ]
+  ],
+  "it": [
+    [
+      "Partite e iCloud",
+      "Dartpop salva profili, punteggi, tiri e tornei sul dispositivo. La sincronizzazione iCloud è attiva per impostazione predefinita. Se iCloud è disponibile, alcune impostazioni e fino a 30 risultati recenti possono essere copiati nel tuo Apple Account. Disattiva iCloud nelle impostazioni di Dartpop per interrompere i salvataggi futuri. Le copie esistenti rimangono."
+    ],
+    [
+      "Condivisione e schermata di blocco",
+      "La condivisione locale è inizialmente disattivata. Con un codice di abbinamento puoi inviare nomi e dati della partita a un dispositivo vicino. Le attività in tempo reale possono mostrare nomi e punteggi sulla schermata di blocco. Decidi tu con chi condividere schede e file CSV."
+    ],
+    [
+      "Inserimento vocale",
+      "La dettatura facoltativa usa il microfono e il riconoscimento vocale di Apple. A seconda della lingua e del dispositivo, Apple può elaborare l’audio sui propri server. La cronologia conserva i tiri senza audio o trascrizioni. Puoi revocare i permessi nelle impostazioni di sistema."
+    ],
+    [
+      "Acquisto unico",
+      "Apple gestisce il pagamento. Dartpop verifica e ripristina l’accesso a Pro tramite StoreKit senza ricevere dati bancari. I contatori delle prove gratuite rimangono sul dispositivo."
+    ],
+    [
+      "Statistiche di utilizzo",
+      "PostHog (UE) si avvia solo con il tuo consenso. Per analizzare l’utilizzo, Dartpop invia un identificativo casuale, informazioni su versione e dispositivo ed eventi selezionati su modalità, fasi della partita, offerta Pro, acquisti e ripristini. Nessun profilo personale, registrazione di sessioni, nome di giocatore, audio o trascrizione. Puoi rifiutare o revocare il consenso nelle impostazioni."
+    ],
+    [
+      "Diagnostica degli arresti anomali",
+      "Sentry (UE) è attivo per impostazione predefinita per diagnosticare gli arresti anomali. I rapporti filtrati includono dettagli tecnici come versione, tipo di errore e stack delle chiamate. Puoi disattivare la diagnostica nelle impostazioni indipendentemente dalle statistiche. Dartpop non usa questi dati per pubblicità mirata."
+    ],
+    [
+      "Fornitori e conservazione",
+      "I dati locali rimangono finché non elimini i dati o l’app. Gestisci separatamente copie iCloud ed esportazioni. La conservazione dei dati tecnici dipende dalle impostazioni e dalle politiche dei fornitori. Il trattamento può avvenire fuori dal tuo Paese. Il sito è ospitato su GitHub Pages senza PostHog né Sentry."
+    ],
+    [
+      "Scelte e diritti",
+      "Puoi modificare le preferenze nell’app. Per richiedere accesso, rettifica o cancellazione dei dati, contatta l’editore di Dartpop."
+    ]
+  ],
+  "pt-PT": [
+    [
+      "Partidas e iCloud",
+      "O Dartpop guarda perfis de jogadores, pontuações, lançamentos e torneios no dispositivo. A sincronização com iCloud está ativa por predefinição. Se o iCloud estiver disponível, algumas definições e até 30 resultados recentes podem ser copiados para a sua conta Apple. Desative o iCloud nas definições do Dartpop para parar as próximas cópias. As cópias existentes são mantidas."
+    ],
+    [
+      "Partilha e ecrã bloqueado",
+      "A partilha local começa desativada. O emparelhamento por código permite enviar nomes e dados da partida para um dispositivo próximo. As atividades em direto podem mostrar nomes e pontuações no ecrã bloqueado. Decide com quem partilha cartões e ficheiros CSV."
+    ],
+    [
+      "Introdução por voz",
+      "O ditado opcional utiliza o microfone e o reconhecimento de voz da Apple. Consoante o idioma e o dispositivo, a Apple pode processar o áudio nos seus servidores. O histórico guarda os lançamentos sem áudio nem transcrições. Pode retirar as permissões nas definições do sistema."
+    ],
+    [
+      "Compra única",
+      "A Apple processa o pagamento. O Dartpop verifica e repõe o acesso Pro com o StoreKit sem receber dados bancários. Os contadores dos testes gratuitos ficam no dispositivo."
+    ],
+    [
+      "Estatísticas de utilização",
+      "O PostHog (UE) só é iniciado com o seu consentimento. Para analisar a utilização, o Dartpop envia um identificador aleatório, informações de versão e dispositivo e eventos selecionados sobre modos de jogo, fases da partida, oferta Pro, compras e reposições. Sem perfis pessoais, gravação de sessões, nomes de jogadores, áudio ou transcrições. Pode recusar ou retirar o consentimento nas definições."
+    ],
+    [
+      "Diagnóstico de falhas",
+      "O Sentry (UE) está ativo por predefinição para diagnosticar falhas. Os relatórios filtrados incluem dados técnicos como a versão, o tipo de erro e a sequência de chamadas. Pode desativar o diagnóstico nas definições independentemente das estatísticas. O Dartpop não usa estes dados para publicidade direcionada."
+    ],
+    [
+      "Prestadores e conservação",
+      "Os dados locais permanecem até os apagar ou remover a aplicação. Faça a gestão das cópias iCloud e exportações em separado. A conservação dos dados técnicos depende das definições e políticas dos prestadores. O tratamento pode ocorrer fora do seu país. Este site está alojado no GitHub Pages e não utiliza PostHog nem Sentry."
+    ],
+    [
+      "Opções e direitos",
+      "Pode alterar as suas opções na aplicação. Para pedir acesso, retificação ou eliminação de dados, contacte o editor do Dartpop."
+    ]
+  ],
+  "pt-BR": [
+    [
+      "Partidas e iCloud",
+      "O Dartpop salva perfis, pontuações, arremessos e torneios no aparelho. A sincronização com o iCloud vem ativada. Se o iCloud estiver disponível, alguns ajustes e até 30 resultados recentes poderão ser copiados para sua Conta Apple. Desative o iCloud nos ajustes do Dartpop para impedir novas cópias. As cópias existentes permanecem."
+    ],
+    [
+      "Compartilhamento e tela bloqueada",
+      "O compartilhamento local começa desativado. O emparelhamento por código permite enviar nomes e dados da partida a um aparelho próximo. As Atividades ao Vivo podem exibir nomes e placares na tela bloqueada. Você escolhe com quem compartilhar cartões e arquivos CSV."
+    ],
+    [
+      "Entrada por voz",
+      "O ditado opcional usa o microfone e o reconhecimento de voz da Apple. Dependendo do idioma e do aparelho, a Apple pode processar o áudio nos servidores dela. O histórico salva os arremessos sem áudio nem transcrições. Você pode revogar as permissões nos ajustes do sistema."
+    ],
+    [
+      "Compra única",
+      "A Apple processa o pagamento. O Dartpop verifica e restaura o acesso Pro via StoreKit sem receber dados bancários. Os contadores de testes gratuitos ficam no aparelho."
+    ],
+    [
+      "Estatísticas de uso",
+      "O PostHog (UE) só é iniciado com seu consentimento. Para analisar o uso, o Dartpop envia um identificador aleatório, informações de versão e aparelho e eventos selecionados sobre modos de jogo, etapas da partida, oferta Pro, compras e restaurações. Sem perfis pessoais, gravação de sessões, nomes de jogadores, áudio ou transcrições. Você pode recusar ou retirar o consentimento nos ajustes."
+    ],
+    [
+      "Diagnóstico de falhas",
+      "O Sentry (UE) vem ativado para diagnosticar falhas. Os relatórios filtrados incluem dados técnicos como versão, tipo de erro e pilha de chamadas. Você pode desativar o diagnóstico nos ajustes independentemente das estatísticas. O Dartpop não usa esses dados para publicidade direcionada."
+    ],
+    [
+      "Provedores e retenção",
+      "Os dados locais permanecem até você apagá-los ou excluir o app. Gerencie as cópias do iCloud e exportações separadamente. A retenção de dados técnicos depende dos ajustes e políticas dos provedores. O processamento pode ocorrer fora do seu país. Este site é hospedado no GitHub Pages e não usa PostHog nem Sentry."
+    ],
+    [
+      "Suas escolhas e direitos",
+      "Você pode alterar suas escolhas no app. Para solicitar acesso, correção ou exclusão de dados, entre em contato com o responsável pelo Dartpop."
+    ]
+  ],
+  "nl-NL": [
+    [
+      "Wedstrijden en iCloud",
+      "Dartpop bewaart spelersprofielen, scores, worpen en toernooien op je apparaat. Synchronisatie via iCloud staat standaard aan. Als iCloud beschikbaar is, kunnen enkele instellingen en maximaal 30 recente resultaten naar je Apple Account worden gekopieerd. Zet iCloud uit in de instellingen van Dartpop om nieuwe kopieën te stoppen. Bestaande kopieën blijven bewaard."
+    ],
+    [
+      "Delen en toegangsscherm",
+      "Lokaal delen staat eerst uit. Met een koppelcode kun je namen en wedstrijdgegevens naar een apparaat in de buurt sturen. Live activiteiten kunnen namen en scores op het toegangsscherm tonen. Je kiest zelf met wie je kaarten en CSV-bestanden deelt."
+    ],
+    [
+      "Spraakinvoer",
+      "Optioneel dicteren gebruikt de microfoon en spraakherkenning van Apple. Afhankelijk van taal en apparaat kan Apple audio op eigen servers verwerken. De geschiedenis bevat alleen worpen, geen opnamen of transcripties. Je kunt rechten intrekken in de systeeminstellingen."
+    ],
+    [
+      "Eenmalige aankoop",
+      "Apple verwerkt de betaling. Dartpop controleert en herstelt Pro via StoreKit zonder je bankgegevens te ontvangen. Tellers voor gratis proefgebruik blijven op het apparaat."
+    ],
+    [
+      "Gebruiksstatistieken",
+      "PostHog (EU) start alleen met jouw toestemming. Om het gebruik te analyseren stuurt Dartpop een willekeurige identificatiecode, versie- en apparaatgegevens en geselecteerde gebeurtenissen rond spelvormen, wedstrijdfasen, het Pro-aanbod, aankopen en herstel. Geen persoonlijke profielen, sessieopnamen, spelersnamen, audio of transcripties. Je kunt toestemming weigeren of intrekken in de instellingen."
+    ],
+    [
+      "Crashdiagnose",
+      "Sentry (EU) staat standaard aan om crashes te onderzoeken. Gefilterde rapporten bevatten technische details zoals versie, fouttype en aanroepstack. Je kunt diagnostiek los van statistieken uitzetten in de instellingen. Dartpop gebruikt deze gegevens niet voor gerichte reclame."
+    ],
+    [
+      "Dienstverleners en bewaartermijnen",
+      "Lokale gegevens blijven bewaard tot je ze of de app verwijdert. Beheer iCloud-kopieën en exports apart. Bewaartermijnen voor technische gegevens hangen af van de instellingen en het beleid van de dienstverleners. Verwerking kan buiten je land plaatsvinden. Deze site draait op GitHub Pages zonder PostHog of Sentry."
+    ],
+    [
+      "Je keuzes en rechten",
+      "Je kunt je keuzes aanpassen in de app. Neem voor inzage, correctie of verwijdering van gegevens contact op met de uitgever van Dartpop."
+    ]
+  ],
+  "no": [
+    [
+      "Kamper og iCloud",
+      "Dartpop lagrer spillerprofiler, poeng, kast og turneringer på enheten. iCloud-synkronisering er på som standard. Hvis iCloud er tilgjengelig, kan enkelte innstillinger og opptil 30 nylige resultater kopieres til Apple-kontoen din. Slå av iCloud i Dartpop-innstillingene for å stoppe nye kopier. Eksisterende kopier beholdes."
+    ],
+    [
+      "Deling og låst skjerm",
+      "Lokal deling er av i utgangspunktet. Sammenkobling med kode lar deg sende navn og kampdata til en enhet i nærheten. Direkteaktiviteter kan vise navn og poeng på låst skjerm. Du velger hvem som får kortene og CSV-filene du deler."
+    ],
+    [
+      "Taleinntasting",
+      "Valgfri diktering bruker mikrofonen og Apples talegjenkjenning. Avhengig av språk og enhet kan Apple behandle lyd på egne servere. Historikken lagrer kast uten opptak eller transkripsjoner. Du kan trekke tilbake tillatelser i systeminnstillingene."
+    ],
+    [
+      "Engangskjøp",
+      "Apple håndterer betalingen. Dartpop bruker StoreKit til å kontrollere og gjenopprette Pro uten å motta bankopplysninger. Tellere for gratis prøvebruk lagres lokalt."
+    ],
+    [
+      "Bruksstatistikk",
+      "PostHog (EU) starter bare med ditt samtykke. For å forstå bruken sender Dartpop en tilfeldig ID, versjons- og enhetsinformasjon og utvalgte hendelser om spillmoduser, kampfaser, Pro-tilbud, kjøp og gjenoppretting. Ingen personprofiler, øktopptak, spillernavn, lyd eller transkripsjoner. Du kan avslå eller trekke tilbake samtykket i innstillingene."
+    ],
+    [
+      "Krasjdiagnostikk",
+      "Sentry (EU) er på som standard for å undersøke krasj. Filtrerte rapporter inneholder tekniske detaljer som versjon, feiltype og kallstakk. Du kan slå av diagnostikk uavhengig av statistikk i innstillingene. Dartpop bruker ikke disse dataene til målrettet reklame."
+    ],
+    [
+      "Leverandører og lagring",
+      "Lokale data beholdes til du sletter dem eller appen. Administrer iCloud-kopier og eksporterte filer separat. Lagringstiden for tekniske data avhenger av leverandørenes innstillinger og retningslinjer. Behandling kan skje utenfor landet ditt. Nettstedet ligger på GitHub Pages uten PostHog eller Sentry."
+    ],
+    [
+      "Valg og rettigheter",
+      "Du kan endre valgene dine i appen. Kontakt utgiveren av Dartpop for å be om innsyn, retting eller sletting."
+    ]
+  ],
+  "sv": [
+    [
+      "Matcher och iCloud",
+      "Dartpop sparar spelarprofiler, poäng, kast och turneringar på enheten. iCloud-synkronisering är på som standard. Om iCloud är tillgängligt kan vissa inställningar och upp till 30 senaste resultat kopieras till ditt Apple-konto. Stäng av iCloud i Dartpops inställningar för att stoppa nya kopior. Befintliga kopior finns kvar."
+    ],
+    [
+      "Delning och låsskärm",
+      "Lokal delning är av från början. Parkoppling med kod låter dig skicka namn och matchdata till en enhet i närheten. Liveaktiviteter kan visa namn och poäng på låsskärmen. Du väljer vem som får kort och CSV-filer."
+    ],
+    [
+      "Röstinmatning",
+      "Valfri diktering använder mikrofonen och Apples taligenkänning. Beroende på språk och enhet kan Apple bearbeta ljud på sina servrar. Historiken sparar kast utan inspelningar eller transkriptioner. Behörigheter kan återkallas i systeminställningarna."
+    ],
+    [
+      "Engångsköp",
+      "Apple hanterar betalningen. Dartpop använder StoreKit för att kontrollera och återställa Pro utan att ta emot bankuppgifter. Räknare för gratis provanvändning finns på enheten."
+    ],
+    [
+      "Användningsstatistik",
+      "PostHog (EU) startar endast med ditt samtycke. För att förstå användningen skickar Dartpop ett slumpmässigt ID, versions- och enhetsinformation och utvalda händelser för spellägen, matchfaser, Pro-erbjudanden, köp och återställningar. Inga personprofiler, sessionsinspelningar, spelarnamn, ljud eller transkriptioner. Du kan neka eller återkalla samtycke i inställningarna."
+    ],
+    [
+      "Kraschdiagnostik",
+      "Sentry (EU) är på som standard för att utreda krascher. Filtrerade rapporter innehåller tekniska uppgifter som version, feltyp och anropsstack. Du kan stänga av diagnostik oberoende av statistiken i inställningarna. Dartpop använder inte dessa uppgifter för riktad reklam."
+    ],
+    [
+      "Leverantörer och lagring",
+      "Lokala data finns kvar tills du tar bort dem eller appen. Hantera iCloud-kopior och exporter separat. Lagringstiden för tekniska data beror på leverantörernas inställningar och policyer. Behandling kan ske utanför ditt land. Webbplatsen finns på GitHub Pages utan PostHog eller Sentry."
+    ],
+    [
+      "Dina val och rättigheter",
+      "Du kan ändra dina val i appen. Kontakta utgivaren av Dartpop för att begära tillgång, rättelse eller radering."
+    ]
+  ],
+  "da": [
+    [
+      "Kampe og iCloud",
+      "Dartpop gemmer spillerprofiler, point, kast og turneringer på enheden. iCloud-synkronisering er slået til som standard. Hvis iCloud er tilgængelig, kan visse indstillinger og op til 30 nylige resultater kopieres til din Apple-konto. Slå iCloud fra i Dartpops indstillinger for at stoppe nye kopier. Eksisterende kopier bevares."
+    ],
+    [
+      "Deling og låseskærm",
+      "Lokal deling er som udgangspunkt slået fra. Parring med kode lader dig sende navne og kampdata til en enhed i nærheden. Liveaktiviteter kan vise navne og point på låseskærmen. Du vælger, hvem der modtager kort og CSV-filer."
+    ],
+    [
+      "Stemmeinput",
+      "Valgfri diktering bruger mikrofonen og Apples talegenkendelse. Afhængigt af sprog og enhed kan Apple behandle lyd på egne servere. Historikken gemmer kast uden optagelser eller transskriptioner. Du kan tilbagekalde tilladelser i systemindstillingerne."
+    ],
+    [
+      "Engangskøb",
+      "Apple håndterer betalingen. Dartpop bruger StoreKit til at kontrollere og gendanne Pro uden at modtage bankoplysninger. Tællere for gratis prøvebrug gemmes lokalt."
+    ],
+    [
+      "Brugsstatistik",
+      "PostHog (EU) starter kun med dit samtykke. For at forstå brugen sender Dartpop et tilfældigt ID, versions- og enhedsoplysninger og udvalgte hændelser om spiltilstande, kampfaser, Pro-tilbud, køb og gendannelser. Ingen personprofiler, sessionsoptagelser, spillernavne, lyd eller transskriptioner. Du kan afvise eller trække samtykket tilbage i indstillingerne."
+    ],
+    [
+      "Fejldiagnostik",
+      "Sentry (EU) er slået til som standard for at undersøge nedbrud. Filtrerede rapporter indeholder tekniske oplysninger som version, fejltype og kaldstak. Du kan slå diagnostik fra uafhængigt af statistik i indstillingerne. Dartpop bruger ikke disse data til målrettede annoncer."
+    ],
+    [
+      "Leverandører og opbevaring",
+      "Lokale data gemmes, indtil du sletter dem eller appen. Administrer iCloud-kopier og eksporter separat. Opbevaring af tekniske data afhænger af leverandørernes indstillinger og politikker. Behandling kan ske uden for dit land. Webstedet ligger på GitHub Pages uden PostHog eller Sentry."
+    ],
+    [
+      "Dine valg og rettigheder",
+      "Du kan ændre dine valg i appen. Kontakt udgiveren af Dartpop for at anmode om indsigt, rettelse eller sletning."
+    ]
+  ],
+  "pl": [
+    [
+      "Mecze i iCloud",
+      "Dartpop przechowuje profile graczy, wyniki, rzuty i turnieje na urządzeniu. Synchronizacja iCloud jest domyślnie włączona. Jeśli iCloud jest dostępny, część ustawień i do 30 ostatnich wyników może trafić na Twoje konto Apple. Wyłącz iCloud w ustawieniach Dartpop, aby zatrzymać kolejne zapisy. Istniejące kopie pozostaną."
+    ],
+    [
+      "Udostępnianie i ekran blokady",
+      "Udostępnianie lokalne jest początkowo wyłączone. Parowanie kodem umożliwia przesłanie imion graczy i danych meczu na pobliskie urządzenie. Aktywności na żywo mogą wyświetlać imiona i wyniki na ekranie blokady. Ty wybierasz odbiorców kart i plików CSV."
+    ],
+    [
+      "Wprowadzanie głosowe",
+      "Opcjonalne dyktowanie korzysta z mikrofonu i rozpoznawania mowy Apple. Zależnie od języka i urządzenia Apple może przetwarzać dźwięk na swoich serwerach. Historia zawiera rzuty bez nagrań i transkrypcji. Uprawnienia możesz wycofać w ustawieniach systemowych."
+    ],
+    [
+      "Jednorazowy zakup",
+      "Apple obsługuje płatność. Dartpop sprawdza i przywraca dostęp do Pro przez StoreKit bez otrzymywania danych bankowych. Liczniki bezpłatnych prób pozostają na urządzeniu."
+    ],
+    [
+      "Statystyki użycia",
+      "PostHog (UE) uruchamia się wyłącznie za Twoją zgodą. Do analizy użycia Dartpop przesyła losowy identyfikator, informacje o wersji i urządzeniu oraz wybrane zdarzenia dotyczące trybów gry, etapów meczu, oferty Pro, zakupów i ich przywracania. Bez profili osobowych, nagrań sesji, imion graczy, dźwięku i transkrypcji. Możesz odmówić lub wycofać zgodę w ustawieniach."
+    ],
+    [
+      "Diagnostyka awarii",
+      "Sentry (UE) jest domyślnie włączone w celu diagnozowania awarii. Filtrowane raporty zawierają dane techniczne, takie jak wersja, typ błędu i stos wywołań. Diagnostykę można wyłączyć w ustawieniach niezależnie od statystyk. Dartpop nie wykorzystuje tych danych do kierowania reklam."
+    ],
+    [
+      "Dostawcy i przechowywanie",
+      "Dane lokalne pozostają do czasu ich usunięcia lub usunięcia aplikacji. Kopiami iCloud i eksportami zarządzaj osobno. Okres przechowywania danych technicznych zależy od ustawień i zasad dostawców. Przetwarzanie może odbywać się poza Twoim krajem. Stronę obsługuje GitHub Pages bez PostHog i Sentry."
+    ],
+    [
+      "Twoje wybory i prawa",
+      "Możesz zmienić swoje wybory w aplikacji. W sprawie dostępu do danych, ich poprawienia lub usunięcia skontaktuj się z wydawcą Dartpop."
+    ]
+  ],
+  "ja": [
+    [
+      "対戦データとiCloud",
+      "Dartpopはプレイヤーのプロフィール、スコア、投げた記録、大会の情報を端末に保存します。iCloud同期は初期設定でオンです。iCloudが利用できる場合、一部の設定と直近の最大30件の結果がApple Accountに保存されることがあります。Dartpopの設定でiCloudをオフにすると、以後の保存は停止します。既存のコピーは残ります。"
+    ],
+    [
+      "共有とロック画面",
+      "ローカル共有は初期設定でオフです。コードでペアリングすると、近くの端末にプレイヤー名や対戦データを送信できます。ライブアクティビティではロック画面に名前やスコアが表示される場合があります。カードやCSVファイルの共有先は自分で選べます。"
+    ],
+    [
+      "音声入力",
+      "任意の音声入力にはマイクとAppleの音声認識を使います。言語や端末によってはAppleのサーバで音声が処理されます。履歴に保存するのは投げた記録で、録音や文字起こしは残りません。権限は端末の設定で取り消せます。"
+    ],
+    [
+      "買い切り購入",
+      "支払いはAppleが処理します。DartpopはStoreKitでProの購入を確認・復元し、銀行口座情報を受け取りません。無料体験の利用回数は端末に保存されます。"
+    ],
+    [
+      "利用状況の分析",
+      "PostHog（EU）は同意した場合のみ起動します。利用状況を把握するため、ランダムな識別子、バージョン、端末情報、ゲームモード、対戦の進行、Proの案内表示、購入と復元に関する一部のイベントを送信します。個人プロフィールの作成やセッションの録画は行わず、プレイヤー名、音声、文字起こしは送信しません。設定で拒否または同意の撤回ができます。"
+    ],
+    [
+      "クラッシュ診断",
+      "Sentry（EU）はクラッシュの原因調査のため初期設定でオンです。フィルター処理したレポートにはバージョン、エラーの種類、スタックトレースなどの技術情報が含まれます。診断は利用統計とは別に設定でオフにできます。Dartpopはこれらのデータをターゲティング広告に使用しません。"
+    ],
+    [
+      "サービス提供者と保存期間",
+      "端末のデータはデータまたはアプリを削除するまで残ります。iCloudのコピーや書き出したファイルは個別に管理してください。技術情報の保存期間は提供者の設定や方針によります。居住国外で処理される場合があります。このサイトはGitHub Pagesでホストされ、PostHogやSentryは動作しません。"
+    ],
+    [
+      "設定と権利",
+      "選択内容はアプリで変更できます。データの開示、訂正、削除のご依頼はDartpopの提供者までご連絡ください。"
+    ]
+  ],
+  "zh-Hans": [
+    [
+      "比赛与 iCloud",
+      "Dartpop 将玩家资料、得分、投镖记录和赛事保存在设备上。iCloud 同步默认开启。如果 iCloud 可用，部分设置和最近最多 30 条比赛结果可能会保存到你的 Apple 账户。在 Dartpop 设置中关闭 iCloud 可停止后续保存，已有副本不会被删除。"
+    ],
+    [
+      "共享与锁定屏幕",
+      "本地共享默认关闭。通过配对码连接后，你可以向附近设备发送玩家姓名和比赛数据。实时活动可能会在锁定屏幕上显示姓名和得分。你可以选择将卡片和 CSV 文件分享给谁。"
+    ],
+    [
+      "语音输入",
+      "可选的语音输入使用麦克风和 Apple 语音识别。根据语言和设备的不同，Apple 可能会在其服务器上处理音频。历史记录仅保存投镖数据，不保留录音或转写文本。你可以在系统设置中撤销权限。"
+    ],
+    [
+      "一次性购买",
+      "Apple 负责处理付款。Dartpop 使用 StoreKit 验证和恢复 Pro 权益，不会收到你的银行信息。免费试用次数保存在设备上。"
+    ],
+    [
+      "使用统计",
+      "PostHog（欧盟）仅在你同意后启动。为了解应用使用情况，Dartpop 会发送随机标识符、版本和设备信息，以及与游戏模式、比赛阶段、Pro 介绍页展示、购买和恢复购买有关的部分事件。不会创建个人档案或录制会话，也不会发送玩家姓名、音频或转写文本。你可以在设置中拒绝或撤回同意。"
+    ],
+    [
+      "崩溃诊断",
+      "Sentry（欧盟）默认开启，用于诊断崩溃。经过筛选的报告包含版本、错误类型和调用堆栈等技术信息。你可以在设置中单独关闭诊断，不影响使用统计。Dartpop 不会将这些数据用于定向广告。"
+    ],
+    [
+      "服务提供商与保留期限",
+      "本地数据会保留到你删除数据或应用为止。请单独管理 iCloud 副本和导出文件。技术数据的保留期限取决于服务提供商的设置和政策。数据可能在你所在的国家或地区以外处理。本网站托管在 GitHub Pages 上，不运行 PostHog 或 Sentry。"
+    ],
+    [
+      "你的选择与权利",
+      "你可以在应用中更改选择。如需访问、更正或删除数据，请联系 Dartpop 的发布者。"
+    ]
+  ],
+  "fr-CA": [
+    [
+      "Vos matchs et iCloud",
+      "Dartpop enregistre les profils des joueurs, les pointages, les lancers et les tournois sur votre appareil. La synchronisation iCloud est activée par défaut. Si iCloud est disponible, certains réglages et jusqu’à 30 résultats récents peuvent être copiés dans votre compte Apple. Désactivez iCloud dans les réglages de Dartpop pour arrêter les prochains enregistrements. Les copies existantes restent dans iCloud."
+    ],
+    [
+      "Partage et écran verrouillé",
+      "Le partage local est désactivé par défaut. Le jumelage par code permet de transmettre les noms et les données de du match à un appareil à proximité. Le suivi en direct peut afficher noms et pointages sur l’écran verrouillé. Vous choisissez les destinataires des cartes et fichiers CSV que vous partagez."
+    ],
+    [
+      "Saisie vocale",
+      "Si vous activez la dictée, Dartpop utilise le micro et la reconnaissance vocale d’Apple. Selon la langue et l’appareil, Apple peut traiter l’audio sur ses serveurs. Seuls les lancers sont ajoutés à l’historique, sans audio ni transcription. Vous pouvez retirer les autorisations dans les réglages système."
+    ],
+    [
+      "Achat unique",
+      "Apple traite le paiement. Dartpop vérifie et restaure votre accès à Pro avec StoreKit, sans recevoir vos coordonnées bancaires. Les compteurs des essais gratuits restent sur l’appareil."
+    ],
+    [
+      "Statistiques d’usage",
+      "PostHog (UE) ne démarre qu’avec votre accord. Pour comprendre l’usage de l’app, Dartpop transmet un identifiant aléatoire, des informations sur la version et l’appareil et une sélection d’événements liés aux modes de jeu, aux étapes des parties, à l’offre Pro, aux achats et aux restaurations. Aucun profil de personne, enregistrement de session, nom de joueur, son ou transcription. Vous pouvez refuser ou retirer votre accord dans Réglages."
+    ],
+    [
+      "Diagnostics de plantage",
+      "Sentry (UE) est activé par défaut pour identifier les plantages. Les rapports filtrés incluent des détails techniques tels que la version, le type d’erreur et la pile d’appels. Vous pouvez désactiver les diagnostics dans Réglages indépendamment des statistiques. Dartpop n’utilise pas ces données pour le ciblage publicitaire."
+    ],
+    [
+      "Prestataires et conservation",
+      "Les données locales restent sur l’appareil jusqu’à leur suppression ou celle de l’app. Gérez les copies iCloud et les fichiers exportés séparément. La conservation des données techniques dépend des réglages et politiques des prestataires. Le traitement peut avoir lieu hors de votre pays. Ce site est hébergé sur GitHub Pages et n’exécute ni PostHog ni Sentry."
+    ],
+    [
+      "Vos choix et vos droits",
+      "Vous pouvez modifier vos choix dans l’app. Pour demander l’accès à vos données, leur rectification ou leur suppression, contactez l’éditeur de Dartpop."
+    ]
+  ],
+  "en-GB": [
+    [
+      "Your games and iCloud",
+      "Dartpop saves player profiles, scores, throws and tournaments on your device. iCloud sync is on by default. When iCloud is available, some settings and up to 30 recent results may be copied to your Apple Account. Turn off iCloud in Dartpop settings to stop future saves. Existing copies stay in iCloud."
+    ],
+    [
+      "Sharing and the Lock Screen",
+      "Local sharing starts off. Pairing by code lets you send player names and game data to a nearby device. Live Activities may show names and scores on the Lock Screen. You choose who receives the cards and CSV files you share."
+    ],
+    [
+      "Voice entry",
+      "Optional dictation uses the microphone and Apple speech recognition. Depending on your language and device, Apple may process audio on its servers. Only throws are saved in match history, without recordings or transcripts. Revoke permissions in system settings at any time."
+    ],
+    [
+      "One-off purchase",
+      "Apple handles payments. Dartpop uses StoreKit to check and restore Pro access without receiving your bank details. Free trial counters stay on your device."
+    ],
+    [
+      "Usage analytics",
+      "PostHog (EU) starts only with your consent. To understand app use, Dartpop sends a random identifier, version and device information and selected events covering game modes, match stages, Pro offer views, purchases and restores. No person profiles, session recordings, player names, audio or transcripts. You can decline or withdraw consent in Settings."
+    ],
+    [
+      "Crash diagnostics",
+      "Sentry (EU) is on by default to diagnose crashes. Filtered reports include technical details such as app version, error type and stack trace. You can disable diagnostics in Settings independently of analytics. Dartpop does not use this data for ad targeting."
+    ],
+    [
+      "Providers and retention",
+      "Local data remains until you delete it or the app. Manage iCloud copies and exports separately. Technical data retention depends on provider settings and policies. Processing may occur outside your country. This site is hosted on GitHub Pages and runs neither PostHog nor Sentry."
+    ],
+    [
+      "Your choices and rights",
+      "You can change your choices in the app. To request access to your data, corrections or deletion, contact the publisher of Dartpop."
+    ]
+  ]
+}

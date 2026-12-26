@@ -1,0 +1,100 @@
+{
+  "it/privacy/": [
+    "it-partite",
+    "it-acquisto-unico",
+    "it-analisi-e-diagnostica",
+    "it-fornitori-e-conservazione",
+    "it-scelte-e-diritti",
+    "it-editore-e-contatto"
+  ],
+  "pt/privacy/": [
+    "pt-partidas",
+    "pt-compra-unica",
+    "pt-analise-e-diagnostico",
+    "pt-prestadores-e-conservacao",
+    "pt-escolhas-e-direitos",
+    "pt-editor-e-contacto"
+  ],
+  "de/privacy/": [
+    "de-spiele",
+    "de-einmaliger-kauf",
+    "de-analyse-und-diagnose",
+    "de-dienstleister-und-speicherung",
+    "de-moeglichkeiten-und-rechte",
+    "de-herausgeber-und-kontakt"
+  ],
+  "es/privacy/": [
+    "es-partidas",
+    "es-compra-unica",
+    "es-analisis-y-diagnostico",
+    "es-proveedores-y-conservacion",
+    "es-opciones-y-derechos",
+    "es-editor-y-contacto"
+  ],
+  "it/support/": [
+    "punteggi",
+    "giochi",
+    "gratis",
+    "ripristino",
+    "dispositivo",
+    "suoni",
+    "dati",
+    "problema",
+    "contatti"
+  ],
+  "pt/support/": [
+    "pontos",
+    "jogos",
+    "gratis",
+    "restaurar",
+    "dispositivo",
+    "sons",
+    "dados",
+    "problema",
+    "contacto"
+  ],
+  "de/support/": [
+    "punkte",
+    "spiele",
+    "gratis",
+    "wiederherstellen",
+    "geraet",
+    "toene",
+    "daten",
+    "problem",
+    "kontakt"
+  ],
+  "es/support/": [
+    "puntos",
+    "juegos",
+    "gratis",
+    "restaurar",
+    "dispositivo",
+    "sonidos",
+    "datos",
+    "problema",
+    "contacto"
+  ],
+  "en/support/": [
+    "scores",
+    "games",
+    "trial",
+    "restore",
+    "device",
+    "sounds",
+    "data",
+    "problem",
+    "contact"
+  ],
+  "support/": [
+    "scores",
+    "jeux",
+    "essai",
+    "restaurer",
+    "appareil",
+    "sons",
+    "donnees",
+    "probleme",
+    "contact"
+  ]
+}
